@@ -34,3 +34,5 @@ There are several ways to get local weather station data for Bath. These all com
 There's a years worth of data [in another dataset](https://data.bathhacked.org/Environment/Historic-Weather-August-2014-Present/xdby-kbhf).
 
 It looks like [Wunderground also has a number of other local stations](https://www.wunderground.com/cgi-bin/findweather/hdfForecast?query=51.383%2C-2.374&sp=IBATH27). So we could aggregate all of these to get an average figure, or use data from closest station to a school, etc.
+
+This would give us a source of much more local data and allow us to collect at half-hourly boundaries to match the energy usage data.
