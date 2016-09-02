@@ -18,5 +18,6 @@ For Energy Sparks we are going to go with the "append" model:
 Which is not ridiculously huge)
 * We can archive or summarise older data if/when necessary
 * We want to capture some metadata about each reading, e.g. whether its in/out of school day, term time, etc.
+* Makes it easier to do some aggregation & summarisation in SQL rather than code?
 
 If this becomes a problem then we can re-evaluate whether a stacked approach, or a specialised time series database is better.
