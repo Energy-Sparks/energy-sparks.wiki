@@ -17,6 +17,7 @@ Research and documents collated as part of the discovery phase of the project
 * [[Energy Usage Sources]]
 * [[Energy Generation Sources]]
 * [[Calendar Data]]
+* [[School Site Information]]
 
 # Development
 
