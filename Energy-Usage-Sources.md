@@ -22,6 +22,8 @@ The data will be published under the Open Government Licence and will appear in 
 * [Gas Usage](https://data.bathhacked.org/Environment/BANES-Energy-Usage-Gas/rd4k-3gss)
 * [Electricity Usage](https://data.bathhacked.org/Government-and-Society/BANES-Energy-Data-Electricity/fqa5-b8ri)
 
+[Historical sample data for several anonymised schools](https://data.bathhacked.org/Environment/Sample-School-Energy-Data-Stacked-/x3zb-b9py) is available for development and testing.
+
 Schools may have several meters installed, e.g. within separate buildings. The platform will need to fetch and store readings from individual meters and then aggregate usage across the whole site.
 
 This means there will be some setup and maintenance required to configure and manage meters at each site.
