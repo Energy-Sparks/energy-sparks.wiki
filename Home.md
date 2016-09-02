@@ -20,4 +20,6 @@ Research and documents collated as part of the discovery phase of the project
 
 # Development
 
-Technical specifications and documentation relating to the application
+Technical specifications and documentation relating to the application.
+
+* [[Time Series Storage]] -- how we're planning to store energy usage, energy generation and weather readings
