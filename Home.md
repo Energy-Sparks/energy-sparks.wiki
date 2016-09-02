@@ -10,6 +10,7 @@ Research and documents collated as part of the discovery phase of the project
 * [[School Energy Efficiency Projects]] -- notes on existing energy efficiency projects and initiatives in schools
 * [[School Energy Competitions]] -- findings and experience on running existing projects
 * [[School Interview Notes]] -- interview notes from meetings with schools
+* [[Graphing Energy Usage]] -- notes on different approaches to graphing and displaying energy usage
 
 # Data Sources
 
