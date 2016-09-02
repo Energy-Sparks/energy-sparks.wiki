@@ -1,8 +1,15 @@
-Welcome to the energy-sparks wiki!
+Welcome to the Energy Sparks project documentation.
+
+This page links to a variety of background research and technical documentation.
 
 # Discovery
 
 Research and documents collated as part of the discovery phase of the project
+
+* [[National Curriculum]] -- what type of data literacy and data visualisation skills are in the national curriculum for our target audience?
+* [[School Energy Efficiency Projects]] -- notes on existing energy efficiency projects and initiatives in schools
+* [[School Energy Competitions]] -- findings and experience on running existing projects
+* [[School Interview Notes]] -- interview notes from meetings with schools
 
 # Data Sources
 
