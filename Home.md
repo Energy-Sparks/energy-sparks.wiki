@@ -24,4 +24,5 @@ Research and documents collated as part of the discovery phase of the project
 
 Technical specifications and documentation relating to the application.
 
+* [[Feature List]] -- high level description of application features, split into core and extended 
 * [[Time Series Storage]] -- how we're planning to store energy usage, energy generation and weather readings
