@@ -38,6 +38,7 @@ When a school user is logged into the application they will be able to add, edit
  * list activities for a school
  * view an activity
 * School energy graph page showing their usage for last 7 days
+ * graph will be annotated to note when the school carried out specific activities in that period
 
 ## Administration
 
@@ -50,11 +51,10 @@ Administration functions. These are likely to grow over time
 
 ## Data Loading
 
+The application will import data from the Bath: Hacked data store. Initially the application will show charts based on the raw energy usage of the school.
+
 * Import gas usage data from the Bath: Hacked data store
 * Import electricity usage data from the Bath: Hacked data store
-* Import weather (temperature) data from the Bath: Hacked data store
-* Import degree day data from degreedays.net
-* Calculate normalised energy usage
 
 ## Competition
 
@@ -68,5 +68,8 @@ These are features that will be added after the core is completed
 
 ## Data Loading
 
+* Import weather (temperature) data from the Bath: Hacked data store
+* Import degree day data from degreedays.net
+* Calculate normalised energy usage and use this for graphing
 * Import solar usage data from BWCE
 * ...
