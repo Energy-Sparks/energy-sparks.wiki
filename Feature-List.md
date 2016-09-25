@@ -8,6 +8,7 @@ Essential features that are required for the first beta version.
 
 * Bootstrap based page layout, standard header/footer, etc
 * Home, about, contact, user documentation
+* Google analytics
 
 ## Authentication & User Accounts
 
