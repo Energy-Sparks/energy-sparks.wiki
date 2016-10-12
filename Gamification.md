@@ -36,6 +36,27 @@ While scores will be public, we're not creating a league table. We want to encou
 
 ## Game Mechanics
 
-## Scoring
+* Schools are awarded points based on an Event occurring
 
-## Iterating on the scores
+* An Event has a type, an associated score and occurs at a particular time
+
+* An Event might be triggered: 
+ * __directly__: through their use of the application, e.g. logging in, recording activities, etc
+ * __indirectly__: through changes to the energy use or generation data
+
+* Examples of events are:
+ * Logging into the application at least once a week -- rewards ongoing use of the application
+ * Recording an Activity (e.g. appointing school monitors)
+ * Recording a set or block of Activities (e.g. performing a related set of Activities adds a bonus score)
+ * Reducing energy usage, e.g. a % reduction in electricity base load or in average week day gas usage
+ * Enrolling in the eco-school programme 
+ * Receiving an eco-school award
+ * Installing solar panels?
+
+* The score awarded by an Event is a fixed value, e.g it doesn't scale based on aspects of the event such as energy saved
+
+* Scores will be calculated daily
+
+* Every academic year, a new game will start and scores will be reset
+
+* The application will keep a history of a School's scores, allowing them to compete with their previous scores.
