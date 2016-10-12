@@ -26,7 +26,9 @@ Scores should be awarded for more than just reducing an energy bill. Educational
 
 **Simply accumulating scores over time will favour schools that start playing earlier**
 
-The mechanics need to balance encouraging ongoing improvement vs discouraging schools that choose to sign up later.
+The mechanics need to balance encouraging ongoing improvement vs discouraging schools that choose to sign up later. 
+
+The game & scoring should also reflect the life-cycle of schools, e.g. be based around academic years.
 
 **Ranking isn't the goal**
 
