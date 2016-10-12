@@ -36,11 +36,11 @@ While scores will be public, we're not creating a league table. We want to encou
 
 ## Game Mechanics
 
-* Schools are awarded points based on an Event occurring
+* Schools are awarded points based on an __Event__ occurring
 
-* An Event has a type, an associated score and occurs at a particular time
+* An __Event__ has a type, an associated score and occurs at a particular time
 
-* An Event might be triggered: 
+* An __Event__ might be triggered: 
  * __directly__: through their use of the application, e.g. logging in, recording activities, etc
  * __indirectly__: through changes to the energy use or generation data
 
@@ -55,8 +55,19 @@ While scores will be public, we're not creating a league table. We want to encou
 
 * The score awarded by an Event is a fixed value, e.g it doesn't scale based on aspects of the event such as energy saved
 
-* Scores will be calculated daily
+* Scores will be calculated daily to reflect ongoing activity
 
 * Every academic year, a new game will start and scores will be reset
 
-* The application will keep a history of a School's scores, allowing them to compete with their previous scores.
+* The application will keep a history of a School's scores, allowing them to compete with their own previous scores, not just against other schools
+
+* An Event might also unlock an Achievement. Achievements are permanent markers of success
+
+* An Achievement will have a name and a description. It will be awarded to a school on a specific date.
+
+* An Achievement is awarded when an Event occurs, or when a type of Event occurs a fixed number of times
+
+* Examples of an Achievement are:
+ * Signing up to Energy Sparks
+ * Recording an Activity every week for a whole term
+ * Receiving an Eco-school award
