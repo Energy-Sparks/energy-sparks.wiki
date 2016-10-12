@@ -61,9 +61,9 @@ While scores will be public, we're not creating a league table. We want to encou
 
 * The application will keep a history of a School's scores, allowing them to compete with their own previous scores, not just against other schools
 
-* An Event might also unlock an Achievement. Achievements are permanent markers of success
+* An Event might also unlock an __Achievement__. Achievements are permanent markers of success
 
-* An Achievement will have a name and a description. It will be awarded to a school on a specific date.
+* An __Achievement__ will have a name and a description. It will be awarded to a school on a specific date.
 
 * An Achievement is awarded when an Event occurs, or when a type of Event occurs a fixed number of times
 
