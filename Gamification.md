@@ -8,27 +8,27 @@ To allow a competitive element participating schools will also be able to compar
 
 ## Game Design
 
-* Some schools will have already taken steps to become energy efficient, while others are just starting out. 
+**Some schools will have already taken steps to become energy efficient, while others are just starting out.** 
 
 A fair scoring system will ensure that all schools have an equal chance to get a good/high score regardless of when they start
 
-* Ongoing participation is as important as short-term activities
+**Ongoing participation is as important as short-term activities**
 
 Scoring should be weighted towards ongoing activities
 
-* Scoring will evolve, but impact of changes of schools should be minimised
+**Scoring will evolve, but impact of changes of schools should be minimised**
 
 We don't want schools to feel like they're being penalised if scoring has to be balanced or tweaked. Ideally score changes should be rolled out in a controlled way.
 
-* Scoring should reflect all activities that a school can carry out
+**Scoring should reflect all activities that a school can carry out**
 
 Scores should be awarded for more than just reducing an energy bill. Educational activities, or those that involve parents should also be rewarded.
 
-* Simply accumulating scores over time will favour schools that start playing earlier
+**Simply accumulating scores over time will favour schools that start playing earlier**
 
 The mechanics need to balance encouraging ongoing improvement vs discouraging schools that choose to sign up later.
 
-* Ranking isn't the goal
+**Ranking isn't the goal**
 
 While scores will be public, we're not creating a league table. We want to encourage participation and create a negative atmosphere.
 
