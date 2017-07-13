@@ -1,6 +1,6 @@
 Notes from meetings with local schools to discuss their use of energy data & participation in energy efficiency projects.
 
-#St. Saviours Primary
+# St. Saviours Primary
 
 Interviewee: parent who was part of the school green team that took the school to [Ecoschool](http://www.eco-schools.org.uk/) award.
 
