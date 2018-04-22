@@ -81,6 +81,7 @@ You can get a `SOCRATA_TOKEN` by:
 * registering on `data.bathhacked.org`
 * from your profile page, create a new application
 * the portal will generate a token for you
+* add the token to your `.env` file
 
 ## Initialise databases
 
