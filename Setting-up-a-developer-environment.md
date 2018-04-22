@@ -39,6 +39,43 @@ Using either an admin tool, like [PgAdmin](https://www.pgadmin.org/) or the [`cr
 
 The first is used to hold your local development database. The second database is used when running the automated tests.
 
+## Create environment variables
+
+The `.env` file in the `energy-sparks` directory contains environment variables used to config the application. It is never added to source control.
+
+```
+#Credentials for data load
+SOCRATA_STORE=data.bathhacked.org
+SOCRATA_TOKEN=...
+SOCRATA_ELECTRICITY_DATASET=...
+SOCRATA_GAS_DATASET=...
+SOCRATA_LIMIT=50000
+
+#Required for devise. This key is for the test server
+SECRET_KEY_BASE="..."
+
+#Staging database configuration. Not required for development, but useful
+#if you need to do any remote admin, e.g. RAILS_ENV=staging rails c
+STAGING_DB_NAME=energysparks
+STAGING_DB_HOST=...
+STAGING_DB_USER=...
+STAGING_DB_PASSWORD="..."
+
+#Staging database configuration. Not required for development, but useful
+#if you need to do any remote admin, e.g. RAILS_ENV=production rails c
+PRODUCTION_DB_NAME=energysparks
+PRODUCTION_DB_HOST=...
+PRODUCTION_DB_USER=...
+PRODUCTION_DB_PASSWORD="..."
+
+#Google analytics tracking code
+GOOGLE_ANALYTICS_CODE="UA-XXXX-Y"
+
+#Mailgun API key and domain
+MG_API_KEY="..."
+MG_DOMAIN="mg.energysparks.uk"
+```
+
 ## Initialise databases
 
 **You will need to edit the `config/database.yml` file to set your postgres username and password**
