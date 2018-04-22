@@ -115,6 +115,31 @@ rails s
 
 Your application should now be running on `http://localhost:3000/`. You should be able to browse around and login and logout using the admin user.
 
-## Add one or more test schools
+## Load basic configuration
 
-TODO
+```
+rake loader:import_activities[etc/banes-default-activities.csv]
+```
+
+```
+rake loader:import_activity_progression[etc/banes_activity_progression.csv]
+```
+
+```
+rails c
+Loader::Calendars.load!(".../etc/banes-default-calendar.csv")
+```
+
+```
+rake loader:import_schools[etc/banes-eligible-schools.csv]
+```
+
+## Load some data for a school
+
+Login as admin
+Edit a school
+Add one or more meters (noting there's a bug)
+
+```
+rake loader:import_school_readings[2018-04-01]
+```
