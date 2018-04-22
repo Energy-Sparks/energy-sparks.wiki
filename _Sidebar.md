@@ -14,3 +14,8 @@
 * [[Feature List]]
 * [[Time Series Storage]]
 * [[Gamification]]
+
+# Research
+
+* [[School Interview Notes]]
+* [[Graphing Energy Usage]]
