@@ -24,7 +24,7 @@
 
 * [[Feature List]]
 * [[Time Series Storage]]
-* [[Gamification]]
+* [[Gamification Design]]
 
 # Research
 
