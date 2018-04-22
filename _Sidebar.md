@@ -2,6 +2,9 @@
 
 * [[Setting up a developer environment]]
 * [[Development process]]
+* [[Data Model]]
+* [[Charting Notes]]
+* [[Gamification Implementation]]
 
 # Operations
 
