@@ -20,7 +20,7 @@ The application only imports data for:
 
 ## Load the archive data
 
-To load archive data, ssh into the live server and run the following command, substituting an appropriate date for YYYY-MM-DD. This will load data for any meter associated with an enrolled schools that does not currently have any reading stored (this is just for safety to avoid reloading any existing data, but could be changed) 
+To load archive data, ssh into the live server and run the following command, substituting an appropriate date for YYYY-MM-DD. This will load data for any enrolled schools that don't currently have meter readings stored in the application. 
 
 ```
 bundle exec rake loader:import_school_readings[YYYY-MM-DD]
