@@ -1,4 +1,4 @@
-# [[Developer documentation]]
+# Developer documentation
 
 * [[Setting up a developer environment]]
 * [[Development process]]
