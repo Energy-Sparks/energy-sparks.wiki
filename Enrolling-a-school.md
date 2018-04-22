@@ -28,10 +28,6 @@ bundle exec rake loader:import_school_readings[YYYY-MM-DD]
 
 Typically the last 6-12 months of data are imported, but it could all be added. However this is a slow, long-running process. Ideally it should have completed before the next daily run of the import.
 
-To avoid any potential issues with ssh session timeouts, it might be worth running the task using `nohup`, e.g:
-
-```
-nohup bundle exec rake loader:import_school_readings[YYYY-MM-DD]
-```
+See [[Importing data]] for more information.
 
 Once the import has completed any **new** data for the school will load automatically when the next import is done. This is currently 6am (see `config/schedule.rb`).
