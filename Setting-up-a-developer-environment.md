@@ -142,6 +142,8 @@ There is a progression system, where schools are recommended a suitable next act
 rake loader:import_activity_progression[etc/banes_activity_progression.csv]
 ```
 
+### Load calendars and schools
+
 This step loads a default calendar for BANES up until 2018. We're not using this feature currently, but as schools are currently associated with a calendar on creation, its worth doing
 
 ```
