@@ -8,7 +8,7 @@ Once a school has enrolled and its data is now on the Bath: Hacked data store th
 
 ## Configure the gas and electricity meters
 
-An administrator needs to edit the school on the live site to add all of the gas and electricity meters. (Note: there's [a bug here](https://github.com/BathHacked/energy-sparks/issues/319)
+An administrator needs to edit the school on the live site to add all of the gas and electricity meters. (Note: there's [a bug here](https://github.com/BathHacked/energy-sparks/issues/319))
 
 Once the meters have been added, the school needs also be marked as "enrolled".
 
