@@ -24,3 +24,4 @@ Releases to production are currently done manually. See [[Releasing the applicat
 * It's automatically redeployed after new code is merged to master
 * It only has a limited set of data (e.g. 3 schools, only historical data) in it, to help with doing some manual testing and sign-off of new features
 * It has limited resources (its a free dyno, with a free database) so could be replaced
+* No data loading happens on the test server
