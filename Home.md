@@ -1,5 +1,4 @@
-Welcome to the Energy Sparks project documentation.
+Welcome to the EnergySparks project documentation.
 
-This page links to a variety of background research and technical documentation.
+The navigation on the right has links to the core documentation.
 
-[[Developer Documentation]]
