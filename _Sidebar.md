@@ -25,6 +25,7 @@
 * [[Feature List]]
 * [[Time Series Storage]]
 * [[Gamification Design]]
+* [[Loading redesign proposal]]
 
 # Research
 
