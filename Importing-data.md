@@ -10,7 +10,7 @@ To load data for all meters that have just been added to the application, e.g. w
 bundle exec rake loader:import_school_readings[YYYY-MM-DD]
 ```
 
-This will load data for any meter associated with enrolled schools that **don't have any meters reading stored**. This is to avoid reloading data for existing schools and meters. 
+This will load data for any meter associated with enrolled schools that **don't have any meters readings stored**. This is to avoid reloading data for existing schools and meters. 
 
 This means that currently this task can't be used to back-fill data for a school that has existing meters with reading, other than by using the task described below.
 
