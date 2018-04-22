@@ -18,4 +18,3 @@
 # Research
 
 * [[School Interview Notes]]
-* [[Graphing Energy Usage]]
