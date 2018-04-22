@@ -1,6 +1,13 @@
 # [[Developer documentation]]
 
 * [[Setting up a developer environment]]
+* [[Development process]]
+
+# Operations
+
+* [[Enrolling a school]]
+* [[Importing data]]
+* [[Releasing the application]]
 
 # Data Sources
 
