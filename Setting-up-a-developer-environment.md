@@ -166,9 +166,10 @@ Once loaded, when you start you application you should see:
 
 I've found it helpful to have some actual live data in my development environment for prototyping and manual testing. To setup loading you need to:
 
-* Login as an admin  user
+* Login as an admin user
+* If you have an MPAN for an  active electricity meter or an MPRN for an active gas meter then make a note of this as you will need it when you add the appropriate meter. If not, you can [download the full CSV](https://data.bathhacked.org/Government-and-Society/BANES-Energy-Data-Electricity/fqa5-b8ri) from the BathHacked datastore and find one related to the relevant school. The gas one is [here](https://data.bathhacked.org/Environment/BANES-Energy-Usage-Gas/rd4k-3gss)
 * Find the school, and then choose "edit" from its homepage
-* Add one or more meters (Note: there's [a bug here](https://github.com/BathHacked/energy-sparks/issues/319), you'll need to hit back to edit the school again)
+* Add one or more meters using the relevant MPAN or MPRN as the 'meter number' (Note: there's [a bug here](https://github.com/BathHacked/energy-sparks/issues/319), you'll need to hit back to edit the school again)
 * Once you've added the meters, change the school to "enrolled" by ticking the relevant checkbox 
 
 Once that is done the school is properly configured and, assuming you have the relevant `SOCRATA_*` environment variables in your configuration file, you can run the following task from the command-line (amending the date as appropriate)
