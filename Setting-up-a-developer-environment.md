@@ -148,7 +148,7 @@ This step loads a default calendar for BANES up until 2018. We're not using this
 
 ```
 rails c
-Loader::Calendars.load!(".../etc/banes-default-calendar.csv")
+Loader::Calendars.load!("etc/banes-default-calendar.csv")
 ```
 
 This step imports the B&NES schools that are currently eligible to be in EnergySparks.
