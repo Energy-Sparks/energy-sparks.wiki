@@ -91,7 +91,7 @@ You need to create the database tables in both the development and test database
 
 ```
 rake db:setup db:seed
-RAILS_ENV=test rake db:setup db:seed
+RAILS_ENV=test rake db:setup
 ```
 
 ## Run tests
