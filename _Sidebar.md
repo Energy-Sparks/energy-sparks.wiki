@@ -7,13 +7,11 @@
 # Operations
 
 * [[Enrolling a school]]
-* [[Importing data]]
 * [[Releasing the application]]
 * [[Third-party services]]
 
 # Data Sources
 
-* [[Weather Data Sources]]
 * [[Energy Usage Sources]]
 * [[Energy Generation Sources]]
 
