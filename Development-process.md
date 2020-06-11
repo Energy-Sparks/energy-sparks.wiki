@@ -25,6 +25,13 @@ Releases to production and test are currently done manually. See [[Hosting and d
 * It has a copy of production data, with some anonymisation
 * It runs all of the usual data load jobs, content generation
 
+## Migrations
+
+The application uses standard Rails database migrations for database changes (don't use them for data migrations)
+
+## After Party
+
+The application uses [After Party](https://github.com/theSteveMitchell/after_party) for any data changes required (rather than having them in a database migration)
 
 ## Analytics release
 

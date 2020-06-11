@@ -2,7 +2,7 @@
 
 ## Web application
 
-Energy Sparks is a relatively straightforward Ruby on Rails web application
+Energy Sparks is a relatively straightforward Ruby on Rails web application with a Postgres database. It uses customised Bootstrap for styling.
 
 ### Asset management
 
@@ -11,6 +11,10 @@ The application was initially developed using sprockets for asset manangement, b
 ### CDN
 
 A CDN is used on test and production to handle all static assets. This is provided by AWS CloudFront
+
+### Caching
+
+The production application uses a file store cache. Previously it did use in-memory cache, but the analytics code has a high memory requirement for an aggregated school and memory is more limited than file space on the server.
 
 ## User authentication and authorisation
 
