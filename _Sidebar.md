@@ -15,7 +15,13 @@
 
 * [[Energy Usage Sources]]
 * [[Energy Generation Sources]]
+* [[Email processing]]
 
 # Research
 
 * [[School Interview Notes]]
+
+# Architecture
+
+* [[How does it fit together?]]
+* [[AWS services]]

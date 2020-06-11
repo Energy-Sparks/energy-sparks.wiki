@@ -6,6 +6,10 @@ The production and test environments are both hosted on AWS. They both use Elast
 
 For example : DO NOT TRY AND UPGRADE A RUNNING ENVIRONMENT TO THE LATEST PLATFORM! Sadly you have to create a new platform first and migrate everything across, see below.
 
+### CDN
+
+A CDN is used on test and production to handle all static assets. This is provided by AWS CloudFront
+
 ### Command line
 
 To manage these environments from the command line, install the ```awscli``` and ```aswebcli``` tools.
@@ -44,7 +48,6 @@ Assuming that all new changes have been merged in to the ```master``` branch and
 eb deploy
 ```
 
-
 ### Configuration
 
 There are two directories which contain EB configuration data in the repository
@@ -64,7 +67,6 @@ This directory (directory)[[https://github.com/BathHacked/energy-sparks/tree/mas
 * Install lftp for doing SFTP to the B&NES ftp server
 * Building caches for packages
 * Setting up the cron jobs
-
 
 
 ## Running tasks on the servers
