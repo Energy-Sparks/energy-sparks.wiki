@@ -86,3 +86,8 @@ Your application should now be running on `http://localhost:3000/`.
 ## Environment Variables	
 
 For more advanced development, you may require some [[environment variables]]
+
+## Local emails
+
+Development mode uses mail catcher for sending mails - you need to install the [mailcatcher gem](https://github.com/sj26/mailcatcher) for this to work correctly.
+

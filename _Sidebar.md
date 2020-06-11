@@ -3,6 +3,7 @@
 * [[Setting up a developer environment]]
 * [[Environment variables]]
 * [[Development process]]
+* [[Hosting and Deployment]]
 
 # Operations
 
