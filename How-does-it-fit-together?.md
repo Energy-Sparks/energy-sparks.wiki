@@ -16,3 +16,10 @@ A CDN is used on test and production to handle all static assets. This is provid
 
 The Devise and CanCanCan libraries are used for user authentication and authorisation
 
+## Analytics 
+
+The analytics code is hosted in a separate github [repository](https://github.com/PhilipTB/energy-sparks_analytics) and is used to provide the advanced analytics of the usage data, weather data etc.
+
+Most of the charting is handled by the analytics too, along with the equivalences.
+
+The repo is referenced in the Gemfile as a github repo, with versioning to enable versioned releases.

@@ -10,7 +10,7 @@ The basic development process is:
 * Once the reviewer has approved and everything is ok on test, then..
 * Merge the pull request
 
-Releases to production and test are currently done manually. See [[Releasing the application]].
+Releases to production and test are currently done manually. See [[Hosting and deployment]].
 
 ## Testing 
 
@@ -24,3 +24,14 @@ Releases to production and test are currently done manually. See [[Releasing the
 * The staging server at [`test.energysparks.uk`](test.energysparks.uk) is another ElasticBeanstalk AWS instance
 * It has a copy of production data, with some anonymisation
 * It runs all of the usual data load jobs, content generation
+
+
+## Analytics release
+
+THe analytics code has traditionally been developed by the project energy expert. To do a proper analytics release you will need to do the following
+
+* Check out the master branch (where generally the energy expert does their development)
+* Update the [version.rb](https://github.com/PhilipTB/energy-sparks_analytics/blob/master/lib/dashboard/version.rb) file with the new version
+* Once commited, create a tag with the same name as the new version and push to github.
+* Update the Energy Sparks analytics version in the Gemfile
+* Run bundle to update the Gemfile.lock file
