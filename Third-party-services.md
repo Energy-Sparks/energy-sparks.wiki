@@ -1,6 +1,6 @@
-Which third-party services does the application currently rely on, and how?
+# Third party services
 
-Note: some of the hosting is currently run by Bath:Hacked and @ldodds so will need to be migrated to accounts owned by EnergySparks.
+Most accounts should be handled by the services@energysparks.uk account
 
 ## Production
 

@@ -8,7 +8,6 @@
 # Operations
 
 * [[Enrolling a school]]
-* [[Releasing the application]]
 * [[Third-party services]]
 
 # Data Sources
