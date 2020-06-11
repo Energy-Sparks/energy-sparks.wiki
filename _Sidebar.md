@@ -1,10 +1,8 @@
 # Developer documentation
 
 * [[Setting up a developer environment]]
+* [[Environment variables]]
 * [[Development process]]
-* [[Data Model]]
-* [[Charting Notes]]
-* [[Gamification Implementation]]
 
 # Operations
 
@@ -18,14 +16,6 @@
 * [[Weather Data Sources]]
 * [[Energy Usage Sources]]
 * [[Energy Generation Sources]]
-* [[Calendar Data]]
-
-# Design Notes
-
-* [[Feature List]]
-* [[Time Series Storage]]
-* [[Gamification Design]]
-* [[Loading redesign proposal]]
 
 # Research
 

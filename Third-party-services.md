@@ -6,16 +6,11 @@ Note: some of the hosting is currently run by Bath:Hacked and @ldodds so will ne
 
 * Google Analytics
 * [Mailgun](https://www.mailgun.com/) for sending password reset reminders
-* [Digital Ocean](https://www.digitalocean.com/) - the live server is a 1GB memory, 30gb disk Ubuntu 16.04 droplet
-* [Amazon RDS](https://aws.amazon.com/) - `db.t2.medium` instance for database
-* [Bath: Hacked data store](https://data.bathhacked.org) to retrieving the energy usage data published by the council
-* names.co.uk - domain name registrar
-* rimuhosting.com - currently running DNS 
+* [Amazon AWS](https://aws.amazon.com/) - for hosting of the application and database
 
 ## Staging
 
-* Heroku - for the test server
-* [Amazon RDS](https://aws.amazon.com/) - for database `db.t2.micro` instance
+* [Amazon AWS](https://aws.amazon.com/) - for hosting of the application and database
 
 ## Development
 

@@ -7,8 +7,8 @@ The navigation on the right has links to the core documentation.
 * [Live site](http://energysparks.uk)
 * [Staging site](http://test.energysparks.uk)
 * [Blog](http://blog.energysparks.uk/)
-* [Huboard](https://huboard.com/BathHacked/energy-sparks)
-* [Project Trello board](https://trello.com/b/DFCc4Yvp/energy-sparks)
 * [Travis builds](https://travis-ci.org/BathHacked/energy-sparks)
+* [Code Climate](https://codeclimate.com/github/BathHacked/energy-sparks/)
+
 
 

@@ -6,28 +6,3 @@ The website documents [how a school can become enrolled](http://www.energysparks
 
 Once a school has enrolled and its data is now on the Bath: Hacked data store there are some admin steps to be completed:
 
-## Configure the gas and electricity meters
-
-An administrator needs to edit the school on the live site to add all of the gas and electricity meters. (Note: there's [a bug here](https://github.com/BathHacked/energy-sparks/issues/319))
-
-Once the meters have been added, the school needs also be marked as "enrolled".
-
-The application only imports data for:
-
-* schools that are enrolled
-* meters that are configured in the application
-* meters that are marked as enabled
-
-## Load the archive data
-
-To load archive data, ssh into the live server and run the following command, substituting an appropriate date for YYYY-MM-DD. This will load data for any enrolled schools that don't currently have meter readings stored in the application. 
-
-```
-bundle exec rake loader:import_school_readings[YYYY-MM-DD]
-```
-
-Typically the last 6-12 months of data are imported, but it could all be added. However this is a slow, long-running process. Ideally it should have completed before the next daily run of the import.
-
-See [[Importing data]] for more information.
-
-Once the import has completed any **new** data for the school will load automatically when the next import is done. This is currently 6am (see `config/schedule.rb`).
