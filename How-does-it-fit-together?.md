@@ -20,6 +20,10 @@ The production application uses a file store cache. Previously it did use in-mem
 
 The Devise and CanCanCan libraries are used for user authentication and authorisation
 
+### Sitemap
+
+A cron job runs every day to generate a sitemap, which is then passed on to Google. This uses the [Site map generator gem](https://github.com/kjvarga/sitemap_generator).
+
 ## Analytics Code base
 
 The analytics code is hosted in a separate github [repository](https://github.com/PhilipTB/energy-sparks_analytics) and is used to provide the advanced analytics of the usage data, weather data etc. It is a required dependency of the web application.
@@ -34,7 +38,11 @@ Currently the code is namespaced as 'dashboard' which is an historical anomaly a
 
 All Energy Sparks data is imported from an AWS S3 bucket specific to the environment, i.e. development, test (or staging) and production. The import data rake task is triggered by a cron job. When the data is imported from the S3 bucket, it is stored within the ```amr_data_feed_readings``` table which aims to store the data in 'raw' format, i.e. no conversion is made of the data, including dates, it's all strings in whatever format the CSV provided it.
 
-This data is not used explicitly by the system, but is first validated.
+The configuration information for each feed, including date formats and method of retrieval are viewable by an Administrator in Energy Sparks, but require developer intervention to amend or update.
+
+Any MPAN/MPRNs which are recognised by Energy Sparks, will have the relevant meter_id populated.
+
+This data is not used explicitly by the system, but is first [validated](#data-feed-validation).
 
 Energy Sparks currently supports three methods of data retrieval to get the data in to the S3 bucket:
 
@@ -75,6 +83,38 @@ Currently this is retrieved from the Dark Sky API - however, as Dark Sky have be
 ### Solar PV 
 
 This is retrieved from an API provided by The University of Sheffield. A [rake](https://github.com/BathHacked/energy-sparks/blob/master/lib/tasks/data_feeds/data_feeds_solar_pv_tuos_loader.rake) task is used, run by a cron job.
+
+## Data feed validation
+
+The raw CSV data requires some processing before it can be used by the Energy Sparks application. This processing happens once a day and is triggered by a cron job and rake task. This processing includes
+
+### Data format handling
+
+Any dates in the raw data is converted in to a Date object using the feed's configured date format.
+
+### Row per day/Row per half hour
+
+Most of the files have a CSV row per day, these can be processed immediately, however, some feeds have a row per half hour. These need translating in to the correct row per day format.
+
+### Simple validation
+
+For example - does each day have 48 readings?
+
+### Reporting issues
+
+If there are issues with the data, then a record is created in the database which can then be sent to the administrators of the system, indicating there was a problem.
+
+### Analytics validation
+
+Once the data has passed through this initial processing, it is passed through to the analytics code which provides a more comprehensive validation, this includes filling in any missing data, or marking when there is a long gap without any data. The data which is returned from the analytics is then stored in the ```amr_validated_readings``` table, ready for use by the application.
+
+## School Aggregation
+
+Although the application now has the validated data, the analytics code requires a more nuanced view of the data. For example, if a single meter is used for Storage Heaters and for general consumption, then the analytics would like these separated out in to two separate pseudo-meters, to support further analysis and charts. 
+
+This aggregation process is run every day for all the schools as part of the content generation process, it can take a significant time and memory to process, so it cannot be run 'on the fly'. The validated data is passed to the analytics, which performs the aggregation and returns all of the aggregated data back to the main application. This data is then cached ready for immediate re-use.
+
+
 
 
 
