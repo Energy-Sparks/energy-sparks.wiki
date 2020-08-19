@@ -25,3 +25,4 @@
 * [[How does it fit together?]]
 * [[AWS services]]
 * [[Chart rendering and gotchas]]
+* [[Alerts architecture and content generation]]
