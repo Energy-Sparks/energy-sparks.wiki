@@ -2,6 +2,7 @@ The basic development process is:
 
 * Create a new local branch from `master` in git for the bug fix or new feature
 * Make the relevant code changes, adding rspec tests as required
+* Check for any suggestions from the commit process (using overcommit)
 * Push the code to the github repository and create a new pull request, assign to yourself
 * Wait for [the travis build](https://travis-ci.org/BathHacked/energy-sparks) to complete to confirm tests run successfully
 * Also check for feedback from [Code Climate](https://codeclimate.com/github/BathHacked/energy-sparks/) and make any suggested changes as required
