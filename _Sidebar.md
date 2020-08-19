@@ -24,3 +24,4 @@
 
 * [[How does it fit together?]]
 * [[AWS services]]
+* [[Chart rendering and gotchas]]
