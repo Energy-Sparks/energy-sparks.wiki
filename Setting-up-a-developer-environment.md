@@ -91,3 +91,6 @@ For more advanced development, you may require some [[environment variables]]
 
 Development mode uses mail catcher for sending mails - you need to install the [mailcatcher gem](https://github.com/sj26/mailcatcher) for this to work correctly.
 
+## Overcommit
+
+Before committing any changes, make sure that ```overcommit``` is installed using ```overcommit --install```
