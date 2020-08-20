@@ -2,6 +2,11 @@
 
 1) Get DB dump from production
 2) Search and replace the production user with the test user in the sql file
+
+Using, for example on macOS
+
+```sed -i '' -e 's/foo/bar/' target.file```
+
 3) On test, drop all tables, schema
 4) Run psql against test database and import database
 
