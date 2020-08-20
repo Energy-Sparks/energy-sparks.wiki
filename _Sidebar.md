@@ -4,6 +4,7 @@
 * [[Environment variables]]
 * [[Development process]]
 * [[Hosting and Deployment]]
+* [[Refreshing test environment]]
 
 # Operations
 
