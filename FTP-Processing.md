@@ -1,4 +1,4 @@
-Data for Bath & North East Somerset is delivered by SFTP.
+Data for Bath & North East Somerset is delivered by FTP.
 
 The file will be called either "30days.csv" (if uncompressed) or "30days.zip" (if compressed).
 
