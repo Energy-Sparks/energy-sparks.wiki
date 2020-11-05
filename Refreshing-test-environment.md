@@ -29,7 +29,7 @@ psql -h <hostname> -U <db-user>  <db-name> <  file-name.sql
 ```
 bin/run_as_webapp bundle exec rake utility:prepare_test_server
 ```
-6) Reset active storage buckets on test adn copy production bucket contents
+6) Reset active storage buckets on test and copy production bucket contents
 ```
 bin/run_as_webapp bundle exec rake utility:clear_active_storage_bucket
 bin/run_as_webapp bundle exec rake utility:copy_active_storage_bucket[*INSERT PRODUCTION ACTIVE STORAGE BUCKET-NAME*]
