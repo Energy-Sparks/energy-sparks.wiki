@@ -4,7 +4,7 @@ The Geocoder gem (https://github.com/alexreisner/geocoder) provides one implemen
 
 The underlying service for looking up postcodes can be changed, and each returns a different set of data.
 
-Here's the data for a postcode lookup using the default Nominatim API:
+Here's the data for a postcode lookup using the default [Nominatim](https://wiki.openstreetmap.org/wiki/Nominatim) API:
 
 ```
 irb(main):001:0> pp Geocoder.search('SA71 4DP')
@@ -34,7 +34,7 @@ irb(main):001:0> pp Geocoder.search('SA71 4DP')
       "country_code"=>"gb"}}>]
 ```
 
-and here's the same lookup using the Postcodes IO API:
+and here's the same lookup using the [Postcodes IO](https://postcodes.io/) API:
 
 
 ```
