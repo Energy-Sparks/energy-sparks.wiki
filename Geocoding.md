@@ -2,6 +2,21 @@ Geocoding is used to find the latitude and longitude of schools based on their p
 
 The Geocoder gem (https://github.com/alexreisner/geocoder) provides one implementation of these features.
 
+Once a class has been geocoded, you can do search queries on a class like:
+
+```
+School.near([51.408892,-2.319103], 100) # find schools within 100 miles of lat/lng
+School.near('NG2 6DX') # find schools near that postcode
+```
+
+or search queries on a specific instance, like:
+
+```
+my_school.distance_from([40.714,-100.234]) # how far is this school from lat/lng point
+my_school.nearbys(30) # find other geocoded objects within 30 miles
+my_school.bearing_to('BA1 7EP') # compass direction to another point
+```
+
 The underlying service for looking up postcodes can be changed, and each returns a different set of data.
 
 Here's the data for a postcode lookup using the default [Nominatim](https://wiki.openstreetmap.org/wiki/Nominatim) API:
