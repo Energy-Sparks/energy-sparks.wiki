@@ -2,7 +2,7 @@ Geocoding is used to find the latitude and longitude of schools based on their p
 
 The Geocoder gem (https://github.com/alexreisner/geocoder) provides one implementation of these features.
 
-Once a class has been geocoded, you can do search queries on a class like:
+Once a class has been geocoded, you can do search queries on that class like:
 
 ```
 School.near([51.408892,-2.319103], 100) # find schools within 100 miles of a point
