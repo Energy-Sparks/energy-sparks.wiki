@@ -37,7 +37,7 @@ irb(main):001:0> pp Geocoder.search('SA71 4DP')
 and here's the same lookup using the Postcodes IO API:
 
 
-`
+```
 irb(main):002:0> pp Geocoder.search('SA71 4DP')
 [#<Geocoder::Result::PostcodesIo:0x00007fb494c1a480
   @cache_hit=nil,
@@ -78,5 +78,5 @@ irb(main):002:0> pp Geocoder.search('SA71 4DP')
       "lsoa"=>"W01000609",
       "msoa"=>"W02000139",
       "lau2"=>"W05000444"}}>]
-`
+```
 
