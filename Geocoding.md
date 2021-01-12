@@ -2,6 +2,12 @@ Geocoding is used to find the latitude and longitude of schools based on their p
 
 The Geocoder gem (https://github.com/alexreisner/geocoder) provides one implementation of these features.
 
+There's a helpful rake task to geocode all the instances of a given class:
+
+```
+rake geocode:all CLASS=School SLEEP=0.25 BATCH=100 
+```
+
 Once a class has been geocoded, you can do search queries on that class like:
 
 ```
