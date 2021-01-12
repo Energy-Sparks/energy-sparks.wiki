@@ -17,7 +17,7 @@ my_school.nearbys(30)                      # find other geocoded objects within 
 my_school.bearing_to('BA1 7EP')            # compass direction to another point
 ```
 
-The underlying service for looking up postcodes can be changed, and each returns a different set of data.
+The underlying service for looking up postcodes can be configured. Each service returns a different set of data.
 
 Here's the data for a postcode lookup using the default [Nominatim](https://wiki.openstreetmap.org/wiki/Nominatim) API:
 
