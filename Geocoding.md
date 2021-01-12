@@ -6,7 +6,7 @@ Once a class has been geocoded, you can do search queries on that class like:
 
 ```
 School.near([51.408892,-2.319103], 100) # find schools within 100 miles of a point
-School.near('NG2 6DX') # find schools near that postcode
+School.near('NG2 6DX')                  # find schools near that postcode
 ```
 
 or search queries on a specific instance, like:
