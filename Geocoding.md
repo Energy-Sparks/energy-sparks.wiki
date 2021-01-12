@@ -6,7 +6,7 @@ The underlying service for looking up postcodes can be changed, and each returns
 
 Here's the data for a postcode lookup using the default Nominatim API:
 
-`
+```
 irb(main):001:0> pp Geocoder.search('SA71 4DP')
 [#<Geocoder::Result::Nominatim:0x00007f93f7381340
   @cache_hit=nil,
@@ -32,7 +32,7 @@ irb(main):001:0> pp Geocoder.search('SA71 4DP')
       "postcode"=>"SA71 4DP",
       "country"=>"United Kingdom",
       "country_code"=>"gb"}}>]
-`
+```
 
 and here's the same lookup using the Postcodes IO API:
 
