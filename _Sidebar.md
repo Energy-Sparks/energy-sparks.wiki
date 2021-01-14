@@ -21,6 +21,7 @@
 * [[Dark Sky Areas]]
 * [[Sheffield Historic Solar PV Data]]
 * [[Importing large data files]]
+* [[Geocoding]]
 
 # Research
 
