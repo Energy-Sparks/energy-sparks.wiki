@@ -46,7 +46,3 @@ Energy usage data will be obtained by taking data feeds from smart meters instal
 |---------|-----------|
 |Solar PV|Solar energy generated from panels installed on the school.
 |National Grid|National grid ½ hourly electricity CO2 intensities, live energy sources
-
-Some schools also generate energy as well as consume it. Schools may have solar installations that offsets their electricity usage. To get a complete view of a schools energy consumption we may also need to understand how much energy they are generating. When a school is configured with Solar PV, these adjustments can be made when generating charts and data.
-
-There is also the option to access data from the Low Carbon Trust's 'hub' - this provides accurate information about Solar PV generation, import and export values.
