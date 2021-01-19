@@ -13,7 +13,7 @@ For developers, the [latest configuration can be found here](https://github.com/
 |4.10am|Backfill [temperature data from Dark Sky](Dark-Sky-Areas) if there aren't enough readings for each area|
 |4.30am|Backfill [Solar PV data from Sheffield Uni](Sheffield-PV-Live-Data) if there aren't enough readings for each area|
 |4.45am|Import all AMR data from CSV files on S3|
-|5.00am|Import Low Carbon Hub meter readings|
+|5.00am|Import [Low Carbon Hub](https://github.com/Energy-Sparks/energy-sparks/wiki/Energy-Generation#low-carbon-hub-pv-data) meter readings|
 |5.05am|Import Solar Edge meter readings|
 |5.15am|Validate AMR readings for each school|
 |5.45am|Run the content batch process for each school|
