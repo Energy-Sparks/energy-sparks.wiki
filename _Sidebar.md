@@ -11,19 +11,17 @@
 
 * [[Enrolling a school]]
 * [[Third-party services]]
+* [[Importing large data files]]
 * [[Background processes]]
 
 # Data Sources
 
 * [[Overview|DataSources]]
-* [[Energy Usage Sources]]
-* [[Energy Generation Sources]]
-* [[Email processing]]
-* [[FTP processing]]
+* [[Energy Usage]]
+* [[Energy Generation]]
+* [[Weather Data]]
 * [[Dark Sky Areas]]
 * [[Sheffield Historic Solar PV Data]]
-* [[Importing large data files]]
-* [[Geocoding]]
 
 # Research
 
@@ -35,3 +33,6 @@
 * [[AWS services]]
 * [[Chart rendering and gotchas]]
 * [[Alerts architecture and content generation]]
+* [[Email processing]]
+* [[FTP processing]]
+* [[Geocoding]]
