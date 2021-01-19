@@ -18,7 +18,7 @@ Where we don't have direct access to solar PV data from individual schools, we u
 
 # Carbon Intensity Data
 
-The [[Carbon Intensity API]](https://carbonintensity.org.uk/) provides both actual and forecast "carbon intensity" readings for the UK National Grid. 
+The [Carbon Intensity API](https://carbonintensity.org.uk/) provides both actual and forecast "carbon intensity" readings for the UK National Grid. 
 
 The Carbon Intensity forecast includes CO2 emissions related to electricity generation only. The includes emissions from all large metered power stations, interconnector imports, transmission and distribution losses, and accounts for national electricity demand, embedded wind and solar generation.
 
