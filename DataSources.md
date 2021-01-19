@@ -33,12 +33,6 @@ To setup a school on the site and to provide useful analysis of their energy dat
 |Forecast Temperature|Forecast temperature, allowing us to notify schools about turning boilers on/off based on forecast|
 |Solar irradiance|Historical data, via Sheffield University (previously Weather Underground). To support analysis of solar data
 
-In future we may also use wind speed/direction or other weather information.
-
-We use interpolated weather data, rather than site-specific observations. The interpolated data should give us better idea of the actual conditions in the area of the schools.
-
-We need historical data to do weather normalisation of energy readings. Your expected energy usage data will vary if its a hot or a cold day.
-
 # [[Energy Usage]]
 
 |Data Type|Description|
