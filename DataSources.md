@@ -31,7 +31,7 @@ We use interpolated weather data, rather than site-specific observations. The in
 
 We need historical data to do weather normalisation of energy readings. Your expected energy usage data will vary if its a hot or a cold day.
 
-# Energy Usage
+# [[Energy Usage]]
 
 |Data Type|Description|
 |---------|-----------|
