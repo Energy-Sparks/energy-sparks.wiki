@@ -24,7 +24,11 @@ We currently process data supplied via email from:
 * meter operators - **IMServ**, **Energy Assets** and Stark
 * suppliers - **EDF** and RWE
 
-IMServ, Energy Assets and EDF are by far the most common at the moment as EDF has the Crown Commercial electricity framework contract which lots of schools and local authorities use. Corona has the Crown Commercial gas framework contract and uses Energy Assets as their meter operator. IMServ and Energy Assets are also very popular with local authorities who have appointed them as their meter operators directly.
+IMServ, Energy Assets and EDF are by far the most common at the moment as EDF has the Crown Commercial electricity framework contract which lots of schools and local authorities use. 
+
+Corona has the Crown Commercial gas framework contract and uses Energy Assets as their meter operator. 
+
+IMServ and Energy Assets are also very popular with local authorities who have appointed them as their meter operators directly.
 
 # Future
 
