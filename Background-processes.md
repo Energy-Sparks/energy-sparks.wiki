@@ -1,0 +1,28 @@
+In addition to the web application, there are a number of background processes that automatically run at different times of the day.
+
+This page lists each of the processes, with a brief overview of what they do.
+
+For developers, the [latest configuration can be found here](https://github.com/Energy-Sparks/energy-sparks/blob/master/.ebextensions/cronjob.config).
+
+|Time|Process|
+|----|-------|
+|3.00am|Load the last 24 hours of data from [the Carbon Intensity API](https://carbon-intensity.github.io/api-definitions/#carbon-intensity-api-v2-0-0)|
+|3.30am|Load the last 10 days of [Solar PV data from Sheffield Uni](Sheffield-Historic-Solar-PV-Data)|
+|3.45am|Load the last 24 hours of [temperature data from Dark Sky](Dark-Sky-Areas)|
+|4.00am|fetch_banes_files_and_push_to_S3|
+|4.10am|Backfill [temperature data from Dark Sky](Dark-Sky-Areas) if there aren't enough readings for each area|
+|4.30am|Backfill [Solar PV data from Sheffield Uni](Sheffield-Historic-Solar-PV-Data) if there aren't enough readings for each area|
+|4.45am|Import all AMR data from CSV files on S3|
+|5.00am|Import Low Carbon Hub meter readings|
+|5.05am|Import Solar Edge meter readings|
+|5.15am|Validate AMR readings for each school|
+|5.45am|Run the content batch process for each school|
+|6.45am|Upload aggregated schools data to S3|
+|7.00am|Refresh the application Google sitemap|
+|7.30am|Upload unvalidated schools to s3|
+|7.45am|Generate email and SMS alerts for schools|
+|8.45am|Send daily notification email for imports|
+|3.00pm|Second run of the Sheffield Solar PV data import|
+
+Data delivered via email is processed [as the emails are received](https://github.com/Energy-Sparks/energy-sparks/wiki/How-does-it-fit-together%3F#email)
+
