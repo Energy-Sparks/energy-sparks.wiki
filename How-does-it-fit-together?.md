@@ -1,4 +1,3 @@
-#How does it fit together
 
 ## Web application
 
