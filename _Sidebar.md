@@ -21,7 +21,7 @@
 * [[Energy Generation]]
 * [[Weather Data]]
 * [[Dark Sky Areas]]
-* [[Sheffield Historic Solar PV Data]]
+* [[Sheffield PV Live Data]]
 
 # Research
 
