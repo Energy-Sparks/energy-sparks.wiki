@@ -6,7 +6,7 @@ For developers, the [latest configuration can be found here](https://github.com/
 
 |Time|Process|
 |----|-------|
-|3.00am|Load the last 24 hours of data from [the Carbon Intensity API](https://carbon-intensity.github.io/api-definitions/#carbon-intensity-api-v2-0-0)|
+|3.00am|Load the last 24 hours of data of [Carbon Intensity](https://github.com/Energy-Sparks/energy-sparks/wiki/Energy-Generation#carbon-intensity-data) data.
 |3.30am|Load the last 10 days of [Solar PV data from Sheffield Uni](Sheffield-Historic-Solar-PV-Data)|
 |3.45am|Load the last 24 hours of [temperature data from Dark Sky](Dark-Sky-Areas)|
 |4.00am|fetch_banes_files_and_push_to_S3|
