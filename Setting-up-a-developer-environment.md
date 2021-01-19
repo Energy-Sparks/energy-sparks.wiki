@@ -15,7 +15,7 @@ You will ultimately need access to the AWS account
 You'll need to install:
 
 * git
-* Postgres
+* Postgres. The current live application is running Postgres 10.13
 * Ruby 2.6.5 or later
 
 We would recommend:
@@ -38,7 +38,11 @@ bundle install
 
 ## Setup development and test databases
 
-Simplest option is to get Rails to build you an empty database. If your postgres database has a username/password restriction, then you will need to add a few environment variables for Rails to use to connect to the database. A default macOS installation using the Postgres.app does not require these setting. Set these in a file called ```.env``` in the root directory of the checked out application.
+Simplest option is to get Rails to build you an empty database. If your postgres database has a username/password restriction, then you will need to add a few environment variables for Rails to use to connect to the development and test databases. 
+
+A default macOS installation using the Postgres.app does not require these setting, but will likely be required on Ubuntu.
+
+Set these in a file called ```.env``` in the root directory of the checked out application.
 
 ```
 DEV_DB_HOST=localhost
