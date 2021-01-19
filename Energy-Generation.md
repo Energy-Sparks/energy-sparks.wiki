@@ -14,9 +14,9 @@ Solar data can come via:
 
 # Low Carbon Hub PV Data
 
-Energy Sparks can fetch PV data from the Low Carbon Hub via their RBee API. The API provides solar PV generation, electricity usage (or offset), and exported PV.
+Energy Sparks can fetch PV data from the [Low Carbon Hub](https://www.lowcarbonhub.org/) via their RBee API. The API provides solar PV generation, electricity usage (or offset), and exported PV.
 
-This is only currently used by a few schools. 
+This is only currently used by a few schools, e.g. [Windmill Primary](https://www.lowcarbonhub.org/p/projects/windmill-school/). 
 
 # Sheffield Solar PV Data
 
