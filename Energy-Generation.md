@@ -14,7 +14,7 @@ Solar data can come via:
 
 # Sheffield Solar PV Data
 
-Where we don't have direct access to solar PV data from individual schools, we use estimated data provided from the [[Sheffield-Historic-Solar-PV-Data]] service.
+Where we don't have direct access to solar PV data from individual schools, we use estimated data provided from the [[Sheffield-PV-Live-Data]] service.
 
 # Carbon Intensity Data
 
