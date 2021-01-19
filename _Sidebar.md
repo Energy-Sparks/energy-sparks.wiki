@@ -11,6 +11,7 @@
 
 * [[Enrolling a school]]
 * [[Third-party services]]
+* [[Background processes]]
 
 # Data Sources
 
