@@ -17,4 +17,12 @@ Solar data can come via:
 [[Sheffield-Historic-Solar-PV-Data]]
 
 # Carbon Intensity Data
-TODO
+
+The [[Carbon Intensity API]](https://carbonintensity.org.uk/) provides both actual and forecast "carbon intensity" readings for the UK National Grid. 
+
+The Carbon Intensity forecast includes CO2 emissions related to electricity generation only. The includes emissions from all large metered power stations, interconnector imports, transmission and distribution losses, and accounts for national electricity demand, embedded wind and solar generation.
+
+The data is provided under an open licence (CC-BY 4.0)) via [[an open API]](https://carbon-intensity.github.io/api-definitions/#carbon-intensity-api-v2-0-0). We regularly fetch the data to obtain the national intensity readings for the last 24 hours.
+
+
+
