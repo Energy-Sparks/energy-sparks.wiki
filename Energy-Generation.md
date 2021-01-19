@@ -10,13 +10,20 @@ when generating charts and data.
 Solar data can come via:
 
 * Email, e.g. Orsis solar monitoring system and soon Solar for Schools
-* API - There is also the option to access data from the Low Carbon Trust's 'hub' - this provides accurate information about Solar PV generation, import and export values.
+* API - Low Carbon Hub, Solar Edge
 
-# Low Carbon Hub PV Data
+## Low Carbon Hub PV Data
 
-Energy Sparks can fetch PV data from the [Low Carbon Hub](https://www.lowcarbonhub.org/) via their [RBee](https://rbeesolar.com/) API. The API provides solar PV generation, electricity usage (or offset), and exported PV.
+Energy Sparks can fetch PV data from the [Low Carbon Hub](https://www.lowcarbonhub.org/) via their [RBee](https://rbeesolar.com/) API. The API provides solar PV generation, import and export values.
 
 This is only currently used by a few schools, e.g. [Windmill Primary](https://www.lowcarbonhub.org/p/projects/windmill-school/). 
+
+## Solar Edge
+
+Access to data via the [Solar Edge](https://www.solaredge.com/) [Monitoring API](https://www.solaredge.com/sites/default/files/se_monitoring_api.pdf)
+
+Only used by a single school.
+
 
 # Sheffield Solar PV Data
 
