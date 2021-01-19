@@ -1,6 +1,14 @@
 An overview of the range of data sources used by the application.
 
-As shown there, there is a wide range of different types of data used in the application. Some of this is provided by the schools or members of the Energy Sparks team, while other data is collected from national, local or site-specific sources.
+As shown there, there is a wide range of different types of data used in the application. 
+
+Some of this is provided by the schools or members of the Energy Sparks team, while other data is collected from national, local or site-specific sources.
+
+The data is:
+
+* entered directly into the application via user and administration interfaces
+* [[processed automatically via email|Email processing]]
+* or imported via [[background processes]]
 
 # School Data
 
