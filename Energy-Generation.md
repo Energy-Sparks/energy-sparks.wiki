@@ -12,6 +12,12 @@ Solar data can come via:
 * Email, e.g. Orsis solar monitoring system and soon Solar for Schools
 * API - There is also the option to access data from the Low Carbon Trust's 'hub' - this provides accurate information about Solar PV generation, import and export values.
 
+# Low Carbon Hub PV Data
+
+Energy Sparks can fetch PV data from the Low Carbon Hub via their RBee API. The API provides solar PV generation, electricity usage (or offset), and exported PV.
+
+This is only currently used by a few schools. 
+
 # Sheffield Solar PV Data
 
 Where we don't have direct access to solar PV data from individual schools, we use estimated data provided from the [[Sheffield-PV-Live-Data]] service.
