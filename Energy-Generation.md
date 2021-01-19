@@ -16,6 +16,5 @@ Solar data can come via:
 
 [[Sheffield-Historic-Solar-PV-Data]]
 
-# Carbon Intensity Data from National Grid
-
+# Carbon Intensity Data
 TODO
