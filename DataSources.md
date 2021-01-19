@@ -17,7 +17,7 @@ To setup a school on the site and to provide useful analysis of their energy dat
 |Meters|Identifiers of gas and electricity meters installed at the school. This allows us to process data for the school
 |Tariffs|Tariffs associated with energy usage and generation, allowing us to calculate costs and energy savings. These can be tied to individual meters, so set as defaults
 
-# Weather Data
+# [[Weather Data]]
 
 |Data Type|Description|
 |---------|-----------|
@@ -40,7 +40,7 @@ We need historical data to do weather normalisation of energy readings. Your exp
 
 Energy usage data will be obtained by taking data feeds from smart meters installed in schools. Meters can be attached to both gas and electricity supplies.
 
-# Energy Generation
+# [[Energy Generation]]
 
 |Data Type|Description|
 |---------|-----------|
