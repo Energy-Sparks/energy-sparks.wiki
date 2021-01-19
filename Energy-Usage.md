@@ -17,7 +17,6 @@ Energy Sparks currently process this AMR data via a number of sources:
 * Manual uploads - this is mostly done to help setup, e.g. to upload historical data, or additional data for an older meter
 * Fetched via SFTP - this is only used in B&NES. The council provide a daily dump of readings, which is collected daily.
 * Email - this is currently the most common approach, as energy providers are generally able to provide an emailed CSV report of usage to customers. Formats vary across providers
-* Via API - the Low Carbon Hub solar data is retrieved this way. The low level API code is in the Analytics Code base. __TODO: is this energy usage or generation?__
 
 We currently process data supplied via email from:
 
