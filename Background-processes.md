@@ -7,11 +7,11 @@ For developers, the [latest configuration can be found here](https://github.com/
 |Time|Process|
 |----|-------|
 |3.00am|Load the last 24 hours of data of [Carbon Intensity](https://github.com/Energy-Sparks/energy-sparks/wiki/Energy-Generation#carbon-intensity-data) data.
-|3.30am|Load the last 10 days of [Solar PV data from Sheffield Uni](Sheffield-Historic-Solar-PV-Data)|
-|3.45am|Load the last 24 hours of [temperature data from Dark Sky](Dark-Sky-Areas)|
+|3.30am|Load the last 10 days of [Solar PV data from Sheffield Uni](Sheffield-PV-Live-Data)|
+|3.45am|Load the last 24 hours of [temperature data from Dark Sky](Dark-Sky-Temperature-Data)|
 |4.00am|FTP data for B&NES and push to S3|
 |4.10am|Backfill [temperature data from Dark Sky](Dark-Sky-Areas) if there aren't enough readings for each area|
-|4.30am|Backfill [Solar PV data from Sheffield Uni](Sheffield-Historic-Solar-PV-Data) if there aren't enough readings for each area|
+|4.30am|Backfill [Solar PV data from Sheffield Uni](Sheffield-PV-Live-Data) if there aren't enough readings for each area|
 |4.45am|Import all AMR data from CSV files on S3|
 |5.00am|Import Low Carbon Hub meter readings|
 |5.05am|Import Solar Edge meter readings|
