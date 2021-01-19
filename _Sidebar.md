@@ -20,7 +20,7 @@
 * [[Energy Usage]]
 * [[Energy Generation]]
 * [[Weather Data]]
-* [[Dark Sky Areas]]
+* [[Dark Sky Temperature Data]]
 * [[Sheffield PV Live Data]]
 
 # Research
