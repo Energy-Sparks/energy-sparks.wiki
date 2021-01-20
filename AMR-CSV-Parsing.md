@@ -23,6 +23,3 @@ Errors and warnings from the loading process can be viewed by administrators.
 # CSV Parsing & Feed Configuration
 
 # CSV Validation
-
-# AMR Data Management
-
