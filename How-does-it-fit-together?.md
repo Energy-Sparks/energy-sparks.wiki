@@ -47,21 +47,11 @@ Energy Sparks currently supports three methods of data retrieval to get the data
 
 ### FTP
 
-This is currently only used for the Bath & North East Somerset (B&NES) data. Every evening they produce a zipped CSV file with 30days worth of readings for a large amount of council properties, not just schools. There is also a 'full' dump of historic data on the FTP server, but this needs to be requested to be refreshed.
-
-A simple [bash script](https://github.com/BathHacked/energy-sparks/blob/master/bin/fetch_banes_files_and_push_to_S3.sh) retrieves the 30 day CSV file and places it in the S3 bucket.
-
-The FTP script is triggered by a cron job.
+[[FTP Processing]]
 
 ### Email
 
-Most suppliers send a daily CSV file, attached to an email. The structure of the CSV files are *usually* consistent for a supplier, but may differ between them. These are all sent to a single gmail account which have filters set up. These filters forward the email on to a special email address specific to the supplier/file format.
-
-The special email addresses are all handled by AWS SES (Simple Email Service) which has incoming rules for incoming emails. The SES rules trigger a set of AWS Lambda functions for which the code is also in the Energy Sparks repository in a [data pipeline directory](https://github.com/BathHacked/energy-sparks/tree/master/data-pipeline). The Lambda code is managed and deployed using the Serverless framework - more information about this is held in the [README](https://github.com/BathHacked/energy-sparks/blob/master/data-pipeline/README.md).
-
-The Lambda functions extract any attachements, unzips them if required, remove any special characters which are in there and places the CSV file ready for import in the relevant S3 bucet.
-
-The Lambda functions run automatically when an email arrives.
+[[Email Processing]]
 
 ### API
 
@@ -85,27 +75,7 @@ This is retrieved from an API provided by The University of Sheffield. A [rake](
 
 ## Data feed validation
 
-The raw CSV data requires some processing before it can be used by the Energy Sparks application. This processing happens once a day and is triggered by a cron job and rake task. This processing includes
-
-### Data format handling
-
-Any dates in the raw data is converted in to a Date object using the feed's configured date format.
-
-### Row per day/Row per half hour
-
-Most of the files have a CSV row per day, these can be processed immediately, however, some feeds have a row per half hour. These need translating in to the correct row per day format.
-
-### Simple validation
-
-For example - does each day have 48 readings?
-
-### Reporting issues
-
-If there are issues with the data, then a record is created in the database which can then be sent to the administrators of the system, indicating there was a problem.
-
-### Analytics validation
-
-Once the data has passed through this initial processing, it is passed through to the analytics code which provides a more comprehensive validation, this includes filling in any missing data, or marking when there is a long gap without any data. The data which is returned from the analytics is then stored in the ```amr_validated_readings``` table, ready for use by the application.
+[[AMR Data Validation]]
 
 ## School Aggregation
 
