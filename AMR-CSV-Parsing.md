@@ -22,4 +22,34 @@ Errors and warnings from the loading process can be viewed by administrators.
 
 # CSV Parsing & Feed Configuration
 
+CSVs are parsed using the default Ruby CSV parser. Invalid UTF-8 characters should already have been stripped out during the [[Email Processing]]. The column separator is defined in the configuration.
+
+The `amr_data_feed_configs` table stores the configuration used to parse and interpret CSV files. The relevant columns are:
+
+* `column_separator` -- the column separator in the CSV file. Default is ","
+* `description` -- descriptive label for the configuration, e.g. `energy-assets`. Required
+* `date_format` -- Ruby data format string, e.g. `%d/%m/%Y`. Required
+* `expected_units`
+* `handle_off_by_one` -- default is false. Required
+* `header_example` -- Expected header to be included in the CSV file, e.g. `"\"MPR\",\"Date\",\"hr0030\",\"hr0100\",\"hr0130\",\"hr0200\",\"..."`. Only if there's a single line?
+* `identifier` -- prefix for files that match this format in S3. Files are stored as part of [[Email Processing]] and [[FTP Processing]]
+* `import_warning_days` -- default is 7
+* `meter_description_field` -- 
+* `mpan_mprn_field` -- name of column that contains MPAN or MPRN identifier. E.g. `\"MPR\"`. Required
+* `msn_field` --
+* `number_of_header_rows` -- Number of rows in CSV to consider to be header rows. default is 0
+* `postcode_field` --
+* `process_type` -- Required. default is `s3_folder`
+* `provider_id_field`
+* `reading_date_field` -- name of column that contains date of meter reading. E.g. `\"Date\"`
+* `reading_fields` -- Required. Array of column names that have the 48 half-hourly meter readings. E.g. `["\"hr0030\"", "\"hr0100\"", "\"hr0130\"", "\"hr0200\"", "\"hr0230\"", "\"hr0300\"", "\"hr0330\"", "\"hr0400\"", "\"hr0430\"", "\"hr0500\"", "\"hr0530\"", "\"hr0600\"", "\"hr0630\"", "\"hr0700\"", "\"hr0730\"", "\"hr0800\"", "\"hr0830\"", "\"hr0900\"", "\"hr0930\"", "\"hr1000\"", "\"hr1030\"", "\"hr1100\"", "\"hr1130\"", "\"hr1200\"", "\"hr1230\"", "\"hr1300\"", "\"hr1330\"", "\"hr1400\"", "\"hr1430\"", "\"hr1500\"", "\"hr1530\"", "\"hr1600\"", "\"hr1630\"", "\"hr1700\"", "\"hr1730\"", "\"hr1800\"", "\"hr1830\"", "\"hr1900\"", "\"hr1930\"", "\"hr2000\"", "\"hr2030\"", "\"hr2100\"", "\"hr2130\"", "\"hr2200\"", "\"hr2230\"", "\"hr2300\"", "\"hr2330\"", "\"hr0000\""]`
+* `row_per_reading` -- Required. default is false
+* `source_type` -- Required. default is `email`
+* `total_field`
+* `units_field`
+
+Note that header field names must be quoted.
+
+There are also `created_at`, `updated_at` fields for notes when configuration has changed.
+
 # CSV Validation
