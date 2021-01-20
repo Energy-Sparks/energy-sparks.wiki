@@ -29,10 +29,11 @@
 
 # Architecture
 
-* [[How does it fit together?]]
 * [[AWS services]]
-* [[Chart rendering and gotchas]]
-* [[Alerts architecture and content generation]]
+* [[How does it fit together?]]
 * [[Email processing]]
+* [[AMR CSV Parsing]]
 * [[FTP processing]]
 * [[Geocoding]]
+* [[Chart rendering and gotchas]]
+* [[Alerts architecture and content generation]]
