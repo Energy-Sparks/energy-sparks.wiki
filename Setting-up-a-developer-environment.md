@@ -105,6 +105,10 @@ The simplest way, without hotloading of assets is to run the application using t
 
 Your application should now be running on `http://localhost:3000/`. 
 
+## Serverless Data Pipeline
+
+One part of the application relies on using Amazon lambda functions. If you're going to be working on the email processing, you also need to install the `serverless` framework and additional gems. More notes in [the background docs](https://github.com/Energy-Sparks/energy-sparks/tree/master/data-pipeline).
+
 ## Environment Variables	
 
 For more advanced development, you may require some [[environment variables]]
