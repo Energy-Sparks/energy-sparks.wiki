@@ -28,7 +28,7 @@ The `amr_data_feed_configs` table stores the configuration used to parse and int
 
 * `column_separator` -- the column separator in the CSV file. Default is ","
 * `description` -- descriptive label for the configuration, e.g. `energy-assets`. Required
-* `date_format` -- Ruby data format string, e.g. `%d/%m/%Y`. Required
+* `date_format` -- Ruby data format string, e.g. `%d/%m/%Y`. Required. Note: if this doesn't work, or is incorrect, then we fall back to `Date.parse` currently
 * `expected_units` -- Specify expected units, e.g. `kWh`
 * `handle_off_by_one` -- default is false. Required
 * `header_example` -- Expected header to be included in the CSV file, e.g. `"\"MPR\",\"Date\",\"hr0030\",\"hr0100\",\"hr0130\",\"hr0200\",\"..."`.
