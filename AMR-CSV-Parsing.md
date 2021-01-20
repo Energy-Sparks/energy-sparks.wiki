@@ -68,6 +68,6 @@ If there is an `expected_units` configured, then this is added to each meter rea
 
 The end result is enough data to populate the `amr_data_feed_readings` table.
 
-Additional validation and interpretation of the rest of the data is handled in [[AMR Data Processing]]
+Additional validation and interpretation of the rest of the data is handled in [[AMR Data Validation]]
 
 
