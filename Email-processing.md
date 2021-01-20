@@ -4,7 +4,7 @@ Most, if not all, offer an option to receive meter readings via email as a CSV a
 
 This part of the system works as follows:
 
-* Meter data for a specific school, or group of schools is sent to an email address which we provide to them, e.g. `school-prefix@example.org.uk`
+* Meter data for a specific school, or group of schools is forwarded to a pre-defined email address for each school or group, e.g. `school-prefix@example.org.uk`. This email address is tied to configuration which helps us to later [[parse the AMR CSV files|AMR CSV Parsing]]. Emails from schools are auto-forwarded to the correct address.
 * Emails are received via Amazon Email Service which has been configured with rules to place emails into S3 buckets. The `school-prefix` is used to group files received via the different email addresses.
 * As emails are received they are automatically processed via Amazon lambda functions to take them through a simple [data pipe-line](https://github.com/Energy-Sparks/energy-sparks/tree/master/data-pipeline) that extracts the attached CSV files (which might be zipped) and place them into a bucket for processing
 * Unprocessed data files are picked up and loaded into the system as part of the regular [[Background processes]].
