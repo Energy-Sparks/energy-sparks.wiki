@@ -55,11 +55,11 @@ Energy Sparks currently supports three methods of data retrieval to get the data
 
 ### API
 
-The only API currently supported is the Low Carbon Hub API - this provides Solar PV data. The interface code for this is in the Analytics code base, but there is a [rake task](https://github.com/BathHacked/energy-sparks/blob/master/lib/tasks/amr_importer/import_low_carbon_hub_readings.rake) and service to handle it in the Energy Sparks code base.
+[Low Carbon Hub API](https://github.com/Energy-Sparks/energy-sparks/wiki/Energy-Generation#low-carbon-hub-pv-data)
 
 ## How does other data enter the system
 
-[[DataSourcesOverview]]
+[[DataSources]]
 
 ## Data feed validation
 
