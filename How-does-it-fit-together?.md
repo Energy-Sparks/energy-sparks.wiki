@@ -59,19 +59,7 @@ The only API currently supported is the Low Carbon Hub API - this provides Solar
 
 ## How does other data enter the system
 
-Energy Sparks also uses daily temperatures, the carbon intensity figures and solar PV generation information to perform it's analyis in the analytics code base. The actual downloading code which interfaces with the various APIs is in the analytics code base, it does extra things like attempting to fill in gaps. That code though is wrapped in the energy sparks code base and is called via a rake task.
-
-### Carbon Intensity data
-
-A [rake](https://github.com/BathHacked/energy-sparks/blob/master/lib/tasks/data_feeds/carbon_intensity_loader.rake) task runs every day to retrieve this data using a cron job. 
-
-### Daily Temperatures
-
-Currently this is retrieved from the Dark Sky API - however, as Dark Sky have been bought by Apple, they have announced that the API will be discontinued in the future. Again a [rake](https://github.com/BathHacked/energy-sparks/blob/master/lib/tasks/data_feeds/dark_sky_temperature_loader.rake) task is used, run by a cron job.
-
-### Solar PV 
-
-This is retrieved from an API provided by The University of Sheffield. A [rake](https://github.com/BathHacked/energy-sparks/blob/master/lib/tasks/data_feeds/data_feeds_solar_pv_tuos_loader.rake) task is used, run by a cron job.
+[[DataSourcesOverview]]
 
 ## Data feed validation
 
