@@ -35,41 +35,29 @@ Currently the code is namespaced as 'dashboard' which is an historical anomaly a
 
 ## How does meter reading data enter the system?
 
-All Energy Sparks data is imported from an AWS S3 bucket specific to the environment, i.e. development, test (or staging) and production. The import data rake task is triggered by a cron job. When the data is imported from the S3 bucket, it is stored within the ```amr_data_feed_readings``` table which aims to store the data in 'raw' format, i.e. no conversion is made of the data, including dates, it's all strings in whatever format the CSV provided it.
-
-The configuration information for each feed, including date formats and method of retrieval are viewable by an Administrator in Energy Sparks, but require developer intervention to amend or update.
-
-Any MPAN/MPRNs which are recognised by Energy Sparks, will have the relevant meter_id populated.
-
-This data is not used explicitly by the system, but is first [validated](#data-feed-validation).
+It's all processed via S3 bucket.
 
 Energy Sparks currently supports three methods of data retrieval to get the data in to the S3 bucket:
 
-### FTP
+* [[FTP Processing]]
+* [[Email Processing]]
+* [Low Carbon Hub API](https://github.com/Energy-Sparks/energy-sparks/wiki/Energy-Generation#low-carbon-hub-pv-data)
 
-[[FTP Processing]]
+This then goes through:
 
-### Email
-
-[[Email Processing]]
-
-### API
-
-[Low Carbon Hub API](https://github.com/Energy-Sparks/energy-sparks/wiki/Energy-Generation#low-carbon-hub-pv-data)
-
-## How does other data enter the system
-
-[[DataSources]]
-
-## Data feed validation
-
-[[AMR Data Validation]]
+* [[AMR CSV Parsing]]
+* [[AMR Data Validation]]
 
 ## School Aggregation
 
 Although the application now has the validated data, the analytics code requires a more nuanced view of the data. For example, if a single meter is used for Storage Heaters and for general consumption, then the analytics would like these separated out in to two separate pseudo-meters, to support further analysis and charts. 
 
 This aggregation process is run every day for all the schools as part of the content generation process, it can take a significant time and memory to process, so it cannot be run 'on the fly'. The validated data is passed to the analytics, which performs the aggregation and returns all of the aggregated data back to the main application. This data is then cached ready for immediate re-use.
+
+## How does other data enter the system?
+
+[[DataSources]]
+
 
 
 
