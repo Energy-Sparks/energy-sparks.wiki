@@ -2,7 +2,7 @@ See also [[AMR CSV Parsing]].
 
 The raw CSV data requires some processing before it can be used by the Energy Sparks application. This processing happens once a day and is triggered by a cron job and rake task. This processing includes
 
-### Data format handling
+### Date format handling
 
 Any dates in the raw data is converted in to a Date object using the feed's configured date format.
 
