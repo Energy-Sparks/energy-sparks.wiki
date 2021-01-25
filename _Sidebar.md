@@ -22,6 +22,7 @@
 * [[Weather Data]]
 * [[Dark Sky Temperature Data]]
 * [[Sheffield PV Live Data]]
+* [[Map Services]]
 
 # Research
 
