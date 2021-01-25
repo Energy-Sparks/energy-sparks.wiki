@@ -2,16 +2,16 @@ We're using Leaflet for maps, which can be configured with various services:
 
 
 ## OS
-var center = [54.9, -4.5];
-var api_key = gon.global.OSDATAHUB_API_KEY;
-var serviceUrl = 'https://api.os.uk/maps/raster/v1/zxy/Light_3857/{z}/{x}/{y}.png?key=' + api_key;
-var attribution = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
-var subdomains = '';
+`var center = [54.9, -4.5];`
+`var api_key = gon.global.OSDATAHUB_API_KEY;`
+`var serviceUrl = 'https://api.os.uk/maps/raster/v1/zxy/Light_3857/{z}/{x}/{y}.png?key=' + api_key;`
+`var attribution = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';`
+`var subdomains = '';`
 
 ## Google
-var serviceUrl = 'http://{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}&language=en-GB';
-var attribution = '&copy; <a href="https://www.google.com">Google Maps</a> &copy; 2021</a>';
-var subdomains = ['mt0','mt1','mt2','mt3'];
+`var serviceUrl = 'http://{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}&language=en-GB';`
+`var attribution = '&copy; <a href="https://www.google.com">Google Maps</a> &copy; 2021</a>';`
+`var subdomains = ['mt0','mt1','mt2','mt3'];`
 
 ## Mapbox
 var api_key = gon.global.MAPBOX_API_KEY;
