@@ -12,10 +12,13 @@ We need historical data to do weather normalisation of energy readings. Your exp
 
 # Current
 
-Data currently comes via [DarkSky|Dark-Sky-Areas]]. But that's being switch off, so we need to find another source
+Data currently comes via [DarkSky|Dark-Sky-Areas]. But that's being switched off, so we need to find another source
 
 Previously we'd used Weather Underground, but this became unavailable.
 
 # Future
 
-In future we are looking to switch to Meteostat.
+In future we are looking to switch to the [Meteostat API](https://dev.meteostat.net/api/).
+
+[[Mapping MeteoStat Weather Stations]]
+ 
