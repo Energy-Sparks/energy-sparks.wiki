@@ -29,7 +29,11 @@ cat lite.json | ./jq-linux64 '[ .[] | select(.country == "GB") | { type: "Featur
  "Point", coordinates: [ .location.longitude, .location.latitude ] } } ] | { type: "FeatureCollection", features: . }' > meteostat.geojson
 ```
 
+At this point you can paste the contents of `meteostat.geojson` into Geojson.io. If that's all you need, then you're done.
+
 I've saved this command-line into a script for convenience.
+
+### How does that command work?
 
 The jq commands in the above do the following:
 
@@ -38,7 +42,7 @@ The jq commands in the above do the following:
 * `[ the above filter | the above template ]` applies the template to every station, producing a new array. This allows us to create a new valid JSON array from our newly templates objects
 * the final pipe takes the array produced by the previous stage and uses it to build a GeoJson FeatureCollection.
 
-At this point you can paste the contents of `meteostat.geojson` into Geojson.io. If that's all you need, then you're done.
+### Merging in the EnergySparks schools
 
 To add in the EnergySparks schools, complete these final steps:
 
