@@ -4,6 +4,7 @@
 - test the api using the https://homebrew.n3rgy.com/demo.html site (Raspberry Pi..!)
 - 3 endpoints - demo, diagnose, data
 - special endpoint to try to backfill missing dates (not part of api, yet)
+- can use Homebrew to set up consent (but trusted consent not available from UI in live..)
 
 ## Nesting of MPANs and MPRN
 - where MPAN and MPRN both exist, both will be available at top level
