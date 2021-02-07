@@ -17,10 +17,10 @@
 
 ## Dates
 - readings data has "available cache" start and end dates
-- these are dates for which data is cached
-- however, there may be dates outside that range - just not in cache yet
+- these are dates for which data is cached in n3rgy database
+- however, there may be dates outside that range in the meters - just not in cache yet
 - they will likely keep requesting until they have all data
-- they will store data going back 13 months from first requests (stored indefintely)
+- they will store data going back 13 months from first requests (stored indefinitely)
 
 ## Inventory
 - inventory only available on live (never implemented in sandbox)
