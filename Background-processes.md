@@ -25,6 +25,7 @@ For developers, the [latest configuration can be found here](https://github.com/
 |7.30am|Upload unvalidated schools to s3|
 |7.45am|Generate email and SMS alerts for schools|
 |8.45am|Send daily notification email for imports|
+|9.00am|Run custom Rollbar RQL reports and email results|
 |3.00pm|Second run of the Sheffield Solar PV data import|
 
 Data delivered via email is processed [as the emails are received](https://github.com/Energy-Sparks/energy-sparks/wiki/How-does-it-fit-together%3F#email)
