@@ -11,7 +11,9 @@ For developers, the [latest configuration can be found here](https://github.com/
 |3.45am|Load the last 24 hours of [temperature data from Dark Sky](Dark-Sky-Temperature-Data)|
 |3.50am|Load the last 24 hours of temperature data from Meteostat|
 |4.00am|FTP data for B&NES and push to S3|
+|4.00am|Import data fron N3RGY API|
 |4.10am|Backfill [temperature data from Dark Sky](Dark-Sky-Areas) if there aren't enough readings for each area|
+|4.15am|Backfill temperature data from Meteostat if there aren't enough readings for each area|
 |4.30am|Backfill [Solar PV data from Sheffield Uni](Sheffield-PV-Live-Data) if there aren't enough readings for each area|
 |4.45am|Import all AMR data from CSV files on S3|
 |5.00am|Import [Low Carbon Hub](https://github.com/Energy-Sparks/energy-sparks/wiki/Energy-Generation#low-carbon-hub-pv-data) meter readings|
