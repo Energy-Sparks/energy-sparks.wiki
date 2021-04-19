@@ -18,7 +18,9 @@ For developers, the [latest configuration can be found here](https://github.com/
 |4.45am|Import all AMR data from CSV files on S3|
 |5.00am|Import [Low Carbon Hub](https://github.com/Energy-Sparks/energy-sparks/wiki/Energy-Generation#low-carbon-hub-pv-data) meter readings|
 |5.05am|Import [Solar Edge](https://github.com/Energy-Sparks/energy-sparks/wiki/Energy-Generation#solar-edge) PV meter readings|
-|5.15am|Validate AMR readings for each school|
+|5.10am|Import data from N3RGY API
+|5.20am|Import tariff data from N3RGY API
+|5.30am|Validate AMR readings for each school|
 |5.45am|Run the content batch process for each school|
 |6.45am|Upload aggregated schools data to S3|
 |7.00am|Refresh the application Google sitemap|
