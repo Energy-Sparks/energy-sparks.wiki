@@ -29,14 +29,17 @@ Install ruby and MQTT:
     gem install mqttgem install jsongem install dategem install csv
 
 
+# Running the test script
 
-Drop the test script in the home directory of the ubuntu user (can use vi and cut and paste)
+Copy the test script into the home directory of the ubuntu user as e.g. 'hildebrand_cad.rb'
 
 Run the test script in tmux so it persists when the SSH session is finished:
 
     tmux
     ruby hildebrand_cad.rb
 
+
+# Retrieving the collected data
 
 
 Retrieve the data files from the server with SCP, e.g.:
