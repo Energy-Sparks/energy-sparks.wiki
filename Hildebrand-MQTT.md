@@ -1,5 +1,7 @@
 The Hildebrand MQTT server can be accessed from a MQTT client running on a standalone EC2 instance.
 
+# Server setup
+
 The instance can be a standard Ubuntu 20.04 (Focal) image e.g. ubuntu/images/hvm-ssd/ubuntu-focal-20.04-amd64-server-20210430.
 
 Settings for memory, vCPU etc can be left as defaults.
@@ -44,6 +46,8 @@ Retrieve the data files from the server with SCP, e.g.:
 
 
 
+
+# Test script
 
 
 For reference, here's a version of the test script that we've been using:
