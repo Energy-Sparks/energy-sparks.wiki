@@ -5,7 +5,7 @@
 
 Using, for example on macOS
 
-```sed -i '' -e 's/energysparksproductiondbuser/energysparkstestdbuser/' energysparksproductiondb.sql```
+```sed -i -e 's/energysparksproductiondbuser/energysparkstestdbuser/' energysparksproductiondb.sql```
 
 3) On test, drop all tables, schema
 
