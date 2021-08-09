@@ -63,7 +63,7 @@ You will be able to access some of the website running this locally, but without
 
 ## Importing sanitised copy of production.
 
-For serious development, we would recommend downloading a copy of the Production database and importing that. If you're going to do this then either do it before running `db:create` and `db:migrate` or drop and recreate the database.
+For serious development, we would recommend downloading a copy of the Production database and importing that. If you're going to do this then either do it before running `db:create` and `db:migrate` OR drop and recreate an existing database (`rake db:drop db:create`).
 
 You can download a copy of the Production database *if* your IP address is added to the relevant RDS security group & you use the correct username and password for the database.
 
@@ -73,7 +73,9 @@ pg_dump -h XXX.YYY.ZZZ.amazonaws.com -U <db user name> <db name> > output.sql
 
 Otherwise ask another developer.
 
-You'll need to rename the Postgres users in the `output.sql` using the `sed` command given in [Refreshing the test environment](https://github.com/Energy-Sparks/energy-sparks/wiki/Refreshing-test-environment). You should use your local database user name which may well be just `postgres`. To import:
+You'll need to rename the Postgres users in the `output.sql` using the `sed` command given in [Refreshing the test environment](https://github.com/Energy-Sparks/energy-sparks/wiki/Refreshing-test-environment). 
+
+You should use your local database user name which may well be just `postgres`. To import:
 
 ```
 psql -U <db-user> energy_sparks_development <  output.sql
