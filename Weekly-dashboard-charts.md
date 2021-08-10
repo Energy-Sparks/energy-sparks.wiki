@@ -5,7 +5,7 @@ Some notes on how the weekly dashboard charts that were originally on the manage
 Then, e.g. `Teachers::SchoolController#show` included:
 
 ```
-      @charts = setup_charts(@school.configuration)
+@charts = setup_charts(@school.configuration)
 ```
 
 Then in `teachers/show.html.erb` included:
