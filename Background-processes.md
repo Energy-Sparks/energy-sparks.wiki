@@ -6,6 +6,7 @@ For developers, the [latest configuration can be found here](https://github.com/
 
 |Time|Process|
 |----|-------|
+|2.00am|Refresh the application Google sitemap to list schools, etc created in last 24 hours|
 |3.00am|Load the last 24 hours of data of [Carbon Intensity](https://github.com/Energy-Sparks/energy-sparks/wiki/Energy-Generation#carbon-intensity-data) data.
 |3.30am|Load the last 10 days of [Solar PV data from Sheffield Uni](Sheffield-PV-Live-Data)|
 |3.45am|Load the last 24 hours of [temperature data from Dark Sky](Dark-Sky-Temperature-Data)|
@@ -22,12 +23,10 @@ For developers, the [latest configuration can be found here](https://github.com/
 |5.20am|Import tariff data from N3RGY API
 |5.30am|Validate AMR readings for each school|
 |5.45am|Run the content batch process for each school|
-|6.45am|Upload aggregated schools data to S3|
-|7.00am|Refresh the application Google sitemap|
+|6.45am|Weekly, on Monday. Upload aggregated schools data to S3|
 |7.30am|Upload unvalidated schools to s3|
 |7.45am|Generate email and SMS alerts for schools|
 |8.45am|Send daily notification email for imports|
-|9.00am|Run custom Rollbar RQL reports and email results|
 |3.00pm|Second run of the Sheffield Solar PV data import|
 
 Data delivered via email is processed [as the emails are received](https://github.com/Energy-Sparks/energy-sparks/wiki/How-does-it-fit-together%3F#email)
