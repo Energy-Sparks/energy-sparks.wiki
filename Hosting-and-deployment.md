@@ -74,7 +74,8 @@ This directory (directory)[[https://github.com/BathHacked/energy-sparks/tree/mas
 To run tasks on the server as the appropriate user with the right environment, all tasks must be run with the bin/run_as_webapp wrapper. e.g.:
 
 ```
-bin/run_as_webapp bundle exec rake ...
+cd current
+sudo bin/run_as_webapp bundle exec rake ...
 ```
 
 # Creating a new environment on Elastic Beanstalk
