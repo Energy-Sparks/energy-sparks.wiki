@@ -5,5 +5,6 @@ environment, all tasks must be run with the bin/run_as_webapp wrapper.
 e.g.:
 
 ```
+cd current
 sudo bin/run_as_webapp bundle exec rake ...
 ```
