@@ -41,6 +41,17 @@ bundle install
 
 ## Setup development and test databases
 
+A fresh install of Postgres may need a user set up with permissions and a password. 
+
+Example for user 'postgres', password 'postgres':
+
+```
+createuser postgres    # answer 'n' to questions
+psql
+alter user postgres with createdb login;
+alter user postgres unencrypted password 'postgres';
+``
+
 Simplest option is to get Rails to build you an empty database. If your postgres database has a username/password restriction, then you will need to add a few environment variables for Rails to use to connect to the development and test databases. 
 
 A default macOS installation using the Postgres.app does not require these setting, but will likely be required on Ubuntu.
@@ -53,6 +64,7 @@ DEV_DB_NAME=energy_sparks_development
 DEV_DB_USERNAME=
 DEV_DB_PASSWORD=
 ```
+
 To create and run the migrations:
 
 ```
