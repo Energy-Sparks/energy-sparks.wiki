@@ -50,7 +50,7 @@ createuser postgres    # answer 'n' to questions
 psql
 alter user postgres with createdb login;
 alter user postgres unencrypted password 'postgres';
-``
+```
 
 Simplest option is to get Rails to build you an empty database. If your postgres database has a username/password restriction, then you will need to add a few environment variables for Rails to use to connect to the development and test databases. 
 
