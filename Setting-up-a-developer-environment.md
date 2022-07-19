@@ -132,7 +132,7 @@ For more advanced development, you may require some [[environment variables]]
 
 ## Local emails
 
-Development mode uses mail catcher for sending mails - you need to install the [mailcatcher gem](https://github.com/sj26/mailcatcher) for this to work correctly.
+Development mode uses mail catcher for sending mails - you need to install the [mailcatcher gem](https://github.com/sj26/mailcatcher) for this to work correctly. If you're on macOS (Monterey or greater) there may also be an extra step required for installation - see [this issue](https://github.com/sj26/mailcatcher/issues/430) for details. 
 
 ## Overcommit
 
