@@ -16,7 +16,7 @@ You'll need to install:
 
 * git
 * Postgres. The current live application is running Postgres 10.13
-* Ruby 2.6.5 or later
+* Ruby 2.7.6 or later
 
 We would recommend:
 
