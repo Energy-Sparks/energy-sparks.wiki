@@ -24,6 +24,11 @@ We would recommend:
 
 For [deploying to test and production](https://github.com/Energy-Sparks/energy-sparks/wiki/Hosting-and-deployment) you will also need some AWS command-line tools.
 
+Note, on OSX, if installing Ruby fails with a message about openssl, you may need to specify a version, e.g.
+
+```
+ruby-install ruby-2.7.6 -- --with-openssl-dir="$(brew --prefix openssl@1.1)"
+```
 
 ## Grab the source code
 
