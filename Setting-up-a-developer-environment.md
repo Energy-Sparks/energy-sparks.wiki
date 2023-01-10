@@ -22,6 +22,8 @@ We would recommend:
 
 * Using a ruby version manager, like [rvm](https://rvm.io), [rbenv](https://github.com/rbenv/rbenv) or [chruby](https://github.com/postmodern/chruby)
 
+* Using a node version manager, like [nvm](https://github.com/nvm-sh/nvm)
+
 For [deploying to test and production](https://github.com/Energy-Sparks/energy-sparks/wiki/Hosting-and-deployment) you will also need some AWS command-line tools.
 
 Note, on OSX, if installing Ruby fails with a message about openssl, you may need to specify a version, e.g.
