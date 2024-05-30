@@ -10,7 +10,6 @@
 
 # Operations
 
-* [[Enrolling a school]]
 * [[Third-party services]]
 * [[Importing large data files]]
 * [[Background processes]]
@@ -21,14 +20,8 @@
 * [[Energy Usage]]
 * [[Energy Generation]]
 * [[Weather Data]]
-* [[Dark Sky Temperature Data]]
 * [[Sheffield PV Live Data]]
 * [[Map Services]]
-* [[Hildebrand MQTT]]
-
-# Research
-
-* [[School Interview Notes]]
 
 # Architecture
 
