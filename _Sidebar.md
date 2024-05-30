@@ -1,18 +1,22 @@
-# Developer documentation
+# Getting Started
 
 * [[Setting up a developer environment]]
 * [[Environment variables]]
 * [[Development process]]
-* [[Hosting and Deployment]]
-* [[Refreshing test environment]]
-* [[Running tasks on the server]]
+
+# Architecture
+
+* [[AWS services]]
+* [[How does it fit together?]]
+* [[Email processing]]
+
+# Developer documentation
+
 * [[Updating schema info with Annotate]]
-
-# Operations
-
-* [[Third-party services]]
-* [[Importing large data files]]
-* [[Background processes]]
+* [[AMR CSV Parsing]]
+* [[AMR Data Validation]]
+* [[Chart rendering and gotchas]]
+* [[Alerts architecture and content generation]]
 
 # Data Sources
 
@@ -23,13 +27,12 @@
 * [[Sheffield PV Live Data]]
 * [[Map Services]]
 
-# Architecture
+# Operations
 
-* [[AWS services]]
-* [[How does it fit together?]]
-* [[Email processing]]
-* [[AMR CSV Parsing]]
-* [[AMR Data Validation]]
+* [[Hosting and Deployment]]
+* [[Refreshing test environment]]
+* [[Running tasks on the server]]
+* [[Third-party services]]
+* [[Importing large data files]]
+* [[Background processes]]
 * [[Geocoding]]
-* [[Chart rendering and gotchas]]
-* [[Alerts architecture and content generation]]
