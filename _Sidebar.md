@@ -28,7 +28,6 @@
 * [[AWS services]]
 * [[How does it fit together?]]
 * [[Email processing]]
-* [[FTP processing]]
 * [[AMR CSV Parsing]]
 * [[AMR Data Validation]]
 * [[Geocoding]]
