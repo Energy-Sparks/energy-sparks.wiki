@@ -15,7 +15,7 @@ You will ultimately need access to the AWS account
 You'll need to install:
 
 * git
-* Postgres. The current live application is running Postgres 10.13
+* Postgres. The current live application is running Postgres 14
 * Ruby 3.2 or later
 
 We would recommend:
