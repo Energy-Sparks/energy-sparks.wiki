@@ -6,10 +6,12 @@ The `.env` file in the `energy-sparks` directory contains environment variables 
 
 ### Database
 
+```
 DEV_DB_HOST=localhost
 DEV_DB_NAME=energy_sparks_development
 DEV_DB_USERNAME=postgres
 DEV_DB_PASSWORD=...
+```
 
 ### AWS environment variables
 
@@ -30,7 +32,7 @@ AWS_DEFAULT_REGION=
 AWS_S3_ACTIVE_STORAGE_BUCKE=
 ```
 
-### Third part service vars
+### Third party service variables
 
 ```
 ### Essential to do the twilio SMS sending
