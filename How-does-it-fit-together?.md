@@ -25,11 +25,11 @@ A cron job runs every day to generate a sitemap, which is then passed on to Goog
 
 ## Analytics Code base
 
-The analytics code is hosted in a separate github [repository](https://github.com/PhilipTB/energy-sparks_analytics) and is used to provide the advanced analytics of the usage data, weather data etc. It is a required dependency of the web application.
+The analytics code was a separate project but is now a sub-project within the main repo. We are in the process of migrating it into the main code base. It is a required dependency of the web application.
 
-Most of the charting is handled by the analytics too, along with the equivalences.
+The analytics handles the detailed energy data analysis, charting and generating of additional data, e.g. equivalences
 
-The repo is referenced in the Gemfile as a github repo, with versioning to enable versioned releases.
+The repo is referenced in the Gemfile using a local path.
 
 Currently the code is namespaced as 'dashboard' which is an historical anomaly as the analytics code was originally providing content for an analytics dashboard. A future refactoring should move it in to a more appropriate namespace.
 
