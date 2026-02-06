@@ -31,6 +31,5 @@
 
 * [[Hosting and Deployment]]
 * [[Third-party services]]
-* [[Importing large data files]]
 * [[Background processes]]
 * [[Geocoding]]
