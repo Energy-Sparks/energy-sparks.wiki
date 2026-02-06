@@ -5,7 +5,9 @@ Energy Sparks is a relatively straightforward Ruby on Rails web application with
 
 ### Asset management
 
-The application was initially developed using sprockets for asset manangement, but following the upgrade to Rails 6 and the addition of ActionText, the webpacker asset pipeline was also added. They work in harmony together but it would be good one day to migrate everything from sprockets to webpacker.
+The application was initially developed using sprockets for asset manangement, but following the upgrade to Rails 6 and the addition of ActionText, the webpacker asset pipeline was also added.
+
+We are starting to move towards importmaps for JS.
 
 ### CDN
 
