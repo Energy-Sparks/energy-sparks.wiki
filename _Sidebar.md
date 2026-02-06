@@ -30,7 +30,6 @@
 # Operations
 
 * [[Hosting and Deployment]]
-* [[Refreshing test environment]]
 * [[Running tasks on the server]]
 * [[Third-party services]]
 * [[Importing large data files]]
