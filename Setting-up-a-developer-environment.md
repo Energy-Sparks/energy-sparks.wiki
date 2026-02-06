@@ -16,7 +16,7 @@ You'll need to install:
 
 * git
 * Postgres. The current live application is running Postgres 14
-* Ruby 3.2 or later
+* Ruby 3.4.8
 
 We would recommend:
 
@@ -34,8 +34,10 @@ ruby-install ruby-2.7.6 -- --with-openssl-dir="$(brew --prefix openssl@1.1)"
 
 ## Grab the source code
 
+Clone the code from this repo, us
+
 ```
-git clone git@github.com:BathHacked/energy-sparks.git
+git clone git@github.com:Energy-Sparks/energy-sparks.git
 ```
 
 All of the code and configuration will be in the `energy-sparks` directory
