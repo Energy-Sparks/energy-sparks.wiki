@@ -34,15 +34,17 @@ ruby-install ruby-2.7.6 -- --with-openssl-dir="$(brew --prefix openssl@1.1)"
 
 ## Grab the source code
 
-Clone the code from this repo, us
+Clone the code from this repo
 
 ```
 git clone git@github.com:Energy-Sparks/energy-sparks.git
 ```
 
-All of the code and configuration will be in the `energy-sparks` directory
+All of the code and configuration will now be in the `energy-sparks` directory
 
 ## Install Gem files
+
+From the `energy-sparks` directory:
 
 ```
 bundle install
@@ -80,40 +82,7 @@ To create and run the migrations:
 rake db:create db:migrate
 ```
 
-You will be able to access some of the website running this locally, but without any further data, exploration and development will be limited.
-
-## Importing sanitised copy of production.
-
-For serious development, we would recommend downloading a copy of the Production database and importing that. If you're going to do this then either do it before running `db:create` and `db:migrate` OR drop and recreate an existing database (`rake db:drop db:create`).
-
-You can download a copy of the Production database *if* your IP address is added to the relevant RDS security group & you use the correct username and password for the database.
-
-```
-pg_dump -h XXX.YYY.ZZZ.amazonaws.com -U <db user name> <db name> > output.sql
-```
-
-Otherwise ask another developer.
-
-You'll need to rename the Postgres users in the `output.sql` using the `sed` command given in [Refreshing the test environment](https://github.com/Energy-Sparks/energy-sparks/wiki/Refreshing-test-environment). 
-
-You should use your local database user name which may well be just `postgres`. To import:
-
-```
-psql -U <db-user> energy_sparks_development <  output.sql
-```
-
-Then anonymising the content by nobbling the Contacts to remove email address and phone numbers. 
-
-Assuming that you have a production user account, let's say with an email address of hi@example.com, then once you have imported the database, run the following:
-
-```
-rails c
-Contact.where.not(email_address: "hi@example.com").update_all(email_address: '', mobile_phone_number: '')
-```
-
-If you don't have a production user, then you should still remove all that information (`Contact.update_all`). This will remove email addresses and phone numbers for all other contacts.
-
-You'll either need to manually create a user, or for speed, change the password of an existing admin account.
+You will be able to access some of the website running this locally, but without any further data, exploration and development will be limited. See later steps.
 
 ## Run tests
 
@@ -124,6 +93,41 @@ rspec
 ```
 
 If you encounter any errors, ensure that you have created the correct databases, that the database can be accessed using the configured username and password, and run the commands to setup both databases
+
+## Importing sanitised copy of production.
+
+For serious development, we would recommend downloading a copy of the Production database and importing that. 
+
+If you're going to do this then either 
+
+- do it before running `db:create` and `db:migrate` OR 
+- drop and recreate an existing database (`rake db:drop db:create`).
+
+You can download a copy of the Production database *if* your IP address is added to the relevant RDS security group & you use the correct username and password for the database.
+
+```
+pg_dump -h XXX.YYY.ZZZ.amazonaws.com -U <db user name> <db name> > output.sql
+```
+
+Otherwise ask another developer.
+
+You'll need to rename the Postgres users in the `output.sql` using this `sed` command as noted in [Refreshing the test environment](https://github.com/Energy-Sparks/energy-sparks/wiki/Refreshing-test-environment). The below assumes you're using the default `postgres` user.
+
+```
+sed -i -e 's/energysparksproductiondbuser/postgres/' energysparksproductiondb.sql
+```
+
+To import:
+
+```
+psql -U <db-user> energy_sparks_development <  output.sql
+```
+
+Then run:
+
+```
+rake db:migrate after_party:run utility:prepare_test_server
+```
 
 ## Run the application
 
@@ -141,7 +145,9 @@ For more advanced development, you may require some [[environment variables]]
 
 ## Local emails
 
-Development mode uses mail catcher for sending mails - you need to install the [mailcatcher gem](https://github.com/sj26/mailcatcher) for this to work correctly. If you're on macOS (Monterey or greater) there may also be an extra step required for installation - see [this issue](https://github.com/sj26/mailcatcher/issues/430) for details. 
+Development mode uses mail catcher for sending mails - you need to install the [mailcatcher gem](https://github.com/sj26/mailcatcher) for this to work correctly. 
+
+If you're on macOS (Monterey or greater) there may also be an extra step required for installation - see [this issue](https://github.com/sj26/mailcatcher/issues/430) for details. 
 
 ## Overcommit
 
