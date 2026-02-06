@@ -111,10 +111,10 @@ pg_dump -h XXX.YYY.ZZZ.amazonaws.com -U <db user name> <db name> > output.sql
 
 Otherwise ask another developer.
 
-You'll need to rename the Postgres users in the `output.sql` using this `sed` command as noted in [Refreshing the test environment](https://github.com/Energy-Sparks/energy-sparks/wiki/Refreshing-test-environment). The below assumes you're using the default `postgres` user.
+You'll need to rename the Postgres users in the `output.sql` using this `sed`. The below assumes you're using the default `postgres` user.
 
 ```
-sed -i -e 's/energysparksproductiondbuser/postgres/' energysparksproductiondb.sql
+sed -i -e 's/energysparksproductiondbuser/postgres/' output.sql
 ```
 
 To import:
