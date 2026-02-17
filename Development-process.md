@@ -18,7 +18,7 @@ Releases to production and test are currently done manually. See [[Hosting and d
 ## Testing 
 
 * Tests are implemented as rspec tests which can be found in the `spec` directory. 
-* There's a mixture of approaches to setting up test data. We use [FactoryGirl](https://github.com/thoughtbot/factory_bot) in some places, static `fixtures` in others
+* There's a mixture of approaches to setting up test data. We mostly prefer use of [FactoryBot](https://github.com/thoughtbot/factory_bot), static `fixtures` in others
 * All system tests use ```rspec``` too
 * Coverage reports will be generated into the `coverage` directory automatically after running the full test suite (although we rarely look at these)
 
