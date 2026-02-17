@@ -3,14 +3,14 @@ The basic development process is:
 * Create a new local branch from `master` in git for the bug fix or new feature. (Note: We usually name the branch after the slug of the related Trello card, to allow some backtracking to original tickets)
 * Make the relevant code changes, adding rspec tests, e.g. to demonstrate bug has been fixed or to fully test the new behaviour/code
 * Handle any code quality feedback from rubocop or erb_lint. These will be produced automatically during the commit process (using overcommit)
-* Push the branch to the main github repository and then create a new Draft pull request
+* Push the branch to the main github repository and then create a new Draft pull request. For larger PRs, we often add checklists in the PR description to help clarify what has been done and what work is remaining.
 * Wait for the Github Actions that run the rspec tests to complete, fixing any issues that come up
-* Continue to iterate on the code as required. We recommend adding checklists to help track progress
-* Ensure there is a clear description of the changes in the pull request, including screenshots to highlight any UX/UI changes
-* Request a code review from another developer. We may do two rounds of review (acceptance of design/feature; code review) for larger changes
+* Continue to iterate on the code as required, until ready for review. Update checklists as required.
+* Before requesting a review, ensure there is a clear description of the changes in the pull request, including screenshots to highlight any UX/UI changes if necessary
+* Request a code review from another developer. We may do two rounds of review for larger changes (a code review and an acceptance review of the new/revised behaviour)
 * Once code is approved merge down into master
-* After merging, deploy to the test environment so any further acceptance testing can happen with wider team. Be sure to update Trello to move tickets from Doing, Done to Awaiting Review on Test
-* Ask for feedback/review by adding a reviewer, if needed
+* After merging, deploy to the test environment so any further acceptance testing can happen with wider team. 
+* Be sure to update Trello to move tickets from Doing, Done to Awaiting Review on Test, as code is merged and released to test
 * Handle any further changes in a new PR
 
 Releases to production and test are currently done manually. See [[Hosting and deployment]].
