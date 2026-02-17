@@ -1,7 +1,7 @@
 The basic development process is:
 
-* Create a new local branch from `master` in git for the bug fix or new feature
-* Make the relevant code changes, adding rspec tests for the changes
+* Create a new local branch from `master` in git for the bug fix or new feature. (Note: We usually name the branch after the slug of the related Trello card, to allow some backtracking to original tickets)
+* Make the relevant code changes, adding rspec tests, e.g. to demonstrate bug has been fixed or to fully test the new behaviour/code
 * Handle any code quality feedback from rubocop or erb_lint. These will be produced automatically during the commit process (using overcommit)
 * Push the branch to the main github repository and then create a new Draft pull request
 * Wait for the Github Actions that run the rspec tests to complete, fixing any issues that come up
