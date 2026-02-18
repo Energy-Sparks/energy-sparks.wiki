@@ -16,13 +16,19 @@ You'll need to install:
 
 * git
 * Postgres. The current live application is running Postgres 14
-* Ruby 3.4.8
+* Ruby 3.4.8 (check the `Gemfile` to be sure you are using the latest version)
+* nodejs
+
+There are some additional dependencies required for testing:
+
+* imagemagick (`sudo apt install -y imagemagick`), required for image manipulation in ActiveStorage
+* Chrome web driver (`sudo apt-get install chromium-chromedriver`), required for running Rspec tests using Selenium
 
 We would recommend:
 
-* Using a ruby version manager, like [rvm](https://rvm.io), [rbenv](https://github.com/rbenv/rbenv) or [chruby](https://github.com/postmodern/chruby)
+* Using a ruby version manager, like [rvm](https://rvm.io), [rbenv](https://github.com/rbenv/rbenv) or [chruby](https://github.com/postmodern/chruby) to manage Ruby versions.
 
-* Using a node version manager, like [nvm](https://github.com/nvm-sh/nvm) (see also [here](https://github.com/nvm-sh/nvm#bash) for `bash` and `zsh` scripts to automatically call `nvm use` using a `.nvmrc` file in the project directory)
+* Using a node version manager, like [nvm](https://github.com/nvm-sh/nvm) (see also [here](https://github.com/nvm-sh/nvm#bash) for `bash` and `zsh` scripts to automatically call `nvm use` using a `.nvmrc` file in the project directory) to manage versions of node
 
 For [deploying to test and production](https://github.com/Energy-Sparks/energy-sparks/wiki/Hosting-and-deployment) you will also need some AWS command-line tools.
 
@@ -135,10 +141,6 @@ The simplest way, without hotloading of assets is to run the application using t
 
 Your application should now be running on `http://localhost:3000/`. 
 
-## Serverless Data Pipeline
-
-One part of the application relies on using Amazon lambda functions. If you're going to be working on the email processing, you also need to install the `serverless` framework and additional gems. More notes in [the background docs](https://github.com/Energy-Sparks/energy-sparks/tree/master/data-pipeline).
-
 ## Environment Variables	
 
 For more advanced development, you may require some [[environment variables]]
@@ -152,3 +154,8 @@ If you're on macOS (Monterey or greater) there may also be an extra step require
 ## Overcommit
 
 Before committing any changes, make sure that ```overcommit``` is installed using ```overcommit --install```
+
+## Serverless Data Pipeline
+
+One part of the application relies on using Amazon lambda functions. If you're going to be working on the email processing, you also need to install the `serverless` framework and additional gems. More notes in [the background docs](https://github.com/Energy-Sparks/energy-sparks/tree/master/data-pipeline).
+
