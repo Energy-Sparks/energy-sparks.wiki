@@ -96,28 +96,33 @@ You will be able to access some of the website running this locally, but without
 
 At this point you should be able to successfully run the tests:
 
+Note: you might want to run a limited number of tests as the full suite takes a long time to run.
+
 ```
 rspec
 ```
 
 If you encounter any errors, ensure that you have created the correct databases, that the database can be accessed using the configured username and password, and run the commands to setup both databases
 
-## Importing sanitised copy of production.
+## Importing sanitised copy of database.
 
-For serious development, we would recommend downloading a copy of the Production database and importing that. 
+We typically use a sanitised copy of our test database in development. It provides a range of real-world data that can be useful for both development and testing. There is always a database dump available to the internal team.
 
-If you're going to do this then either 
+If you have an export and are using the default postgres user to manage the databases then you can do:
 
-- do it before running `db:create` and `db:migrate` OR 
-- drop and recreate an existing database (`rake db:drop db:create`).
+```
+rake db:drop db:create
+psql -U <db-user> energy_sparks_development <  export.sql
+rake db:migrate after_party:run
+```
 
-You can download a copy of the Production database *if* your IP address is added to the relevant RDS security group & you use the correct username and password for the database.
+## Notes on exporting from another database
+
+You can download a copy of the database using pg_dump, e.g.
 
 ```
 pg_dump -h XXX.YYY.ZZZ.amazonaws.com -U <db user name> <db name> > output.sql
 ```
-
-Otherwise ask another developer.
 
 You'll need to rename the Postgres users in the `output.sql` using this `sed`. The below assumes you're using the default `postgres` user.
 
@@ -125,21 +130,13 @@ You'll need to rename the Postgres users in the `output.sql` using this `sed`. T
 sed -i -e 's/energysparksproductiondbuser/postgres/' output.sql
 ```
 
-To import:
-
-```
-psql -U <db-user> energy_sparks_development <  output.sql
-```
-
-Then run:
-
-```
-rake db:migrate after_party:run utility:prepare_test_server
-```
-
 ## Run the application
 
-The simplest way, without hotloading of assets is to run the application using the ```rails server``` or ```rails s``` command. However, the best way for development is to use the ```./run_server.sh``` script which will fire up the rails server and the wepback dev server so that the webpack based assets can be hot loaded.
+Run `bin/dev` which starts the application server and webpack so that assets are hotloaded.
+
+Otherwise `rails s` will work as normal. 
+
+Or `SCOUT_DEV_TRACE=true rails s` to run the with Scout APM gem enabled for identifying performance issues on individual pages.
 
 Your application should now be running on `http://localhost:3000/`. 
 
