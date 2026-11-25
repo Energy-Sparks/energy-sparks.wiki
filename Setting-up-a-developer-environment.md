@@ -15,7 +15,7 @@ You will ultimately need access to the AWS account
 You'll need to install:
 
 * git
-* Postgres. The current live application is running Postgres 14
+* Postgres. The current live application is running Postgres 18
 * Ruby 3.4.13 (check the `Gemfile` to be sure you are using the latest version)
 * nodejs
 
@@ -71,9 +71,11 @@ alter user postgres with createdb login;
 alter user postgres unencrypted password 'postgres';
 ```
 
-Simplest option is to get Rails to build you an empty database. If your postgres database has a username/password restriction, then you will need to add a few environment variables for Rails to use to connect to the development and test databases. 
+If your postgres database has a username/password restriction, then you will need to add a few environment variables for Rails to use to connect to the development and test databases. See `database.yml`
 
 A default macOS installation using the Postgres.app does not require these setting, but will likely be required on Ubuntu.
+
+You may also need to update Postgres to allow local logins via username/password. Requires updating `pg_hba.conf`
 
 Set these in a file called ```.env``` in the root directory of the checked out application.
 
