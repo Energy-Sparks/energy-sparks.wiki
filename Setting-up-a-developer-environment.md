@@ -16,13 +16,15 @@ You'll need to install:
 
 * git
 * Postgres. The current live application is running Postgres 14
-* Ruby 3.4.8 (check the `Gemfile` to be sure you are using the latest version)
+* Ruby 3.4.13 (check the `Gemfile` to be sure you are using the latest version)
 * nodejs
 
 There are some additional dependencies required for testing:
 
 * imagemagick (`sudo apt install -y imagemagick`), required for image manipulation in ActiveStorage
 * Chrome web driver (`sudo apt-get install chromium-chromedriver`), required for running Rspec tests using Selenium
+
+For releasing code and managing our environment we use the [Elastic Beanstalk command-line](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3.html) tool and (more rarely) the [AWS command-line tool](https://aws.amazon.com/cli/). You'll need AWS access keys and secrets to configure access.
 
 We would recommend:
 
